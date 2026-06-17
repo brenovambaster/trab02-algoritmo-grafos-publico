@@ -1,0 +1,2410 @@
+﻿Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_01.txt  |  20 instancias  |  Algoritmo: idastar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #1  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  13  15   7
+   11  12   9   5
+    6   _   2   1
+    4   8  10   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDDRUUULDDDRUURRDLDLUURULLDRDRUURDDDLUUURDDDLULUURRDLLLU
+  Custo         : 57 movimentos
+  Nos expandidos: 3696531
+  Nos gerados   : 7008255
+  Iteracoes     : 8
+  Tempo         : 3545.510 ms
+  Fator b*      : 1.269
+======================================================================
+======================================================================
+Instancia #2  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   5   4  10
+    9  12   8  14
+    2   3   7   1
+    _  15  11   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UUURDRDLUURDDRUULDDRDLLUULDDRUULDDRUULURDRRDDLUURULLDLU
+  Custo         : 55 movimentos
+  Nos expandidos: 1712318
+  Nos gerados   : 3374368
+  Iteracoes     : 7
+  Tempo         : 1675.812 ms
+  Fator b*      : 1.262
+======================================================================
+======================================================================
+Instancia #3  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   7   8   2
+   13  11  10   4
+    9  12   5   _
+    3   6   1  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDDLUUURDLDLDRURRULLDLUURDLURRRDLDLURDDLULURURDDDLURRUULLL
+  Custo         : 59 movimentos
+  Nos expandidos: 61539647
+  Nos gerados   : 124713855
+  Iteracoes     : 10
+  Tempo         : 71100.412 ms
+  Fator b*      : 1.323
+======================================================================
+======================================================================
+Instancia #4  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5  12  10   7
+   15  11  14   _
+    8   2   1  13
+    3   4   9   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLURDDLULDRURDLDLUURRULDDDRURDLUURDLUULLDRDDRUULURDRULLL
+  Custo         : 56 movimentos
+  Nos expandidos: 10514047
+  Nos gerados   : 20590782
+  Iteracoes     : 8
+  Tempo         : 12628.606 ms
+  Fator b*      : 1.300
+======================================================================
+======================================================================
+Instancia #5  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   7  14  13
+   10   3   9  12
+   11   5   6  15
+    1   2   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UUULDDRUULLDLDRDRURUULDLLDDRRURULLDLDRRURULULDDRRUULLDLU
+  Custo         : 56 movimentos
+  Nos expandidos: 1252581
+  Nos gerados   : 2512649
+  Iteracoes     : 7
+  Tempo         : 1344.609 ms
+  Fator b*      : 1.248
+======================================================================
+======================================================================
+Instancia #6  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   7   1   9
+   12   3   6  15
+    8  11   2   5
+   10   _   4  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RRUULLURRDLDLLUURRDLDDRRULDLLUURDLURURRDLDLDRULURULL
+  Custo         : 52 movimentos
+  Nos expandidos: 2098557
+  Nos gerados   : 4203855
+  Iteracoes     : 7
+  Tempo         : 2621.604 ms
+  Fator b*      : 1.285
+======================================================================
+======================================================================
+Instancia #7  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    2  11  15   5
+   13   4   6   7
+   12   8  10   1
+    9   3  14   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLLUURDRRUULDRULLLDRRDDLULURRDDLURRULURDLDDRUULULDLU
+  Custo         : 52 movimentos
+  Nos expandidos: 45547087
+  Nos gerados   : 90075500
+  Iteracoes     : 12
+  Tempo         : 54149.891 ms
+  Fator b*      : 1.369
+======================================================================
+======================================================================
+Instancia #8  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  11  15   3
+    8   _   4   2
+    6  13   9   5
+   14   1  10   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RULDLDRRUULDDDRUURDDLLLUUURRDLDLUURDRRDLLURDDLLUUU
+  Custo         : 50 movimentos
+  Nos expandidos: 2345502
+  Nos gerados   : 4562622
+  Iteracoes     : 8
+  Tempo         : 2718.993 ms
+  Fator b*      : 1.302
+======================================================================
+======================================================================
+Instancia #9  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14   9  11
+    5   4   8   2
+   13  12   6   7
+   10   1  15   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULULDDLURUULDDRURULLDRRRULDRDDLLURURDLDLLURUUL
+  Custo         : 46 movimentos
+  Nos expandidos: 41724
+  Nos gerados   : 83163
+  Iteracoes     : 6
+  Tempo         : 65.061 ms
+  Fator b*      : 1.213
+======================================================================
+======================================================================
+Instancia #10  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  11   8   9
+    _  15   7  10
+    4   3   6  14
+    5  12   2   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URRDDDRUUULDLDRULLDRUULDDDRUUURDRDLULLDRRDRUULDRUULDLURDLLU
+  Custo         : 59 movimentos
+  Nos expandidos: 24899361
+  Nos gerados   : 50000639
+  Iteracoes     : 8
+  Tempo         : 30894.537 ms
+  Fator b*      : 1.302
+======================================================================
+======================================================================
+Instancia #11  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   9  13  14
+    6   3   7  12
+   10   8   4   _
+   15   2  11   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DLLLURRRULLDRDLLURULURRDDRUULDRDDLUULULDDRDRULUULDDDRUUUL
+  Custo         : 57 movimentos
+  Nos expandidos: 12387944
+  Nos gerados   : 24553631
+  Iteracoes     : 7
+  Tempo         : 14614.872 ms
+  Fator b*      : 1.298
+======================================================================
+======================================================================
+Instancia #12  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   1   9   6
+    4   8  12   5
+    7   2   3   _
+   10  11  13  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLLURRDLULDRDLUUURRDRDLLULDRUURRDDLLDRULURULL
+  Custo         : 45 movimentos
+  Nos expandidos: 98824
+  Nos gerados   : 200524
+  Iteracoes     : 6
+  Tempo         : 139.945 ms
+  Fator b*      : 1.245
+======================================================================
+======================================================================
+Instancia #13  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3   6   5   2
+   10   _  15  14
+    1   4  13  12
+    9   8  11   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LDRRRDLULDRUUULLDDRURRULLLDDDRRUURULDRDDLULLUU
+  Custo         : 46 movimentos
+  Nos expandidos: 763130
+  Nos gerados   : 1463211
+  Iteracoes     : 5
+  Tempo         : 1071.757 ms
+  Fator b*      : 1.300
+======================================================================
+======================================================================
+Instancia #14  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   6   8   1
+   11   5  14  10
+    3   4   9  13
+   15   2   _  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RUULULDDLDRRULLUURDRDRULDLLDRRRULLULDRDRRULULLURRRDLLURDLLU
+  Custo         : 59 movimentos
+  Nos expandidos: 16573880
+  Nos gerados   : 31530551
+  Iteracoes     : 9
+  Tempo         : 19329.037 ms
+  Fator b*      : 1.292
+======================================================================
+======================================================================
+Instancia #15  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  11   4  12
+    1   8   9  15
+    6   5  14   2
+    7   3  10   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LUUULDLURDDDRULLDRULURRDRUULDRULLDRDLULURRDDDLLURRDRUULDDLLUUU
+  Custo         : 62 movimentos
+  Nos expandidos: 55113226
+  Nos gerados   : 107091466
+  Iteracoes     : 9
+  Tempo         : 64034.666 ms
+  Fator b*      : 1.302
+======================================================================
+======================================================================
+Instancia #16  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   3   2   5
+   10   9  15   6
+    8  14  13  11
+   12   4   7   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLUUURRDLLLDRRDRUULDDRULDLUURURDDLLLURRULL
+  Custo         : 42 movimentos
+  Nos expandidos: 1105253
+  Nos gerados   : 2201111
+  Iteracoes     : 9
+  Tempo         : 1703.947 ms
+  Fator b*      : 1.349
+======================================================================
+======================================================================
+Instancia #17  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15  14   _   4
+   11   1   6  13
+    7   5   8   9
+    3   2  10  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLDDDRURRUULLLDDRRURULLLDRRDDLLURDRRUUULLLDRDDRRUUULLDDLDRRRUUULLL
+  Custo         : 66 movimentos
+  Nos expandidos: 152816248
+  Nos gerados   : 296619497
+  Iteracoes     : 11
+  Tempo         : 165792.186 ms
+  Fator b*      : 1.301
+======================================================================
+======================================================================
+Instancia #18  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6   _  14  12
+    1  15   9  10
+   11   4   7   2
+    8   3   5  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RRDDLUULLDDRRULLDRDRUURDLLURDLDRRUULURDDLUULDDLDRRUUULL
+  Custo         : 55 movimentos
+  Nos expandidos: 3757325
+  Nos gerados   : 7310292
+  Iteracoes     : 7
+  Tempo         : 4057.639 ms
+  Fator b*      : 1.281
+======================================================================
+======================================================================
+Instancia #19  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  11   8   3
+   14   _   6  15
+    1   4  13   9
+    5  12   2  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDLLDRUULDDDRURDRUULDDRULDLUUURDLULDDRRRULLLU
+  Custo         : 46 movimentos
+  Nos expandidos: 224109
+  Nos gerados   : 465233
+  Iteracoes     : 5
+  Tempo         : 284.624 ms
+  Fator b*      : 1.263
+======================================================================
+======================================================================
+Instancia #20  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  12  11   3
+   13   7   9  15
+    2  14   8  10
+    4   1   5   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UULLLDDRUUULDDRRDLLURURULLDDRDRRUULLDRRULULDDRDLLUUU
+  Custo         : 52 movimentos
+  Nos expandidos: 2061186
+  Nos gerados   : 4131131
+  Iteracoes     : 9
+  Tempo         : 2391.682 ms
+  Fator b*      : 1.285
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_02.txt  |  20 instancias  |  Algoritmo: idastar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #21  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   8  14   6
+   11   4   7   _
+    5   1  10  15
+    3  13   9   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DDLURULDLLDRULUURDRDLLUURDRDLDRRUULURDDLUULDDDRULDLUUU
+  Custo         : 54 movimentos
+  Nos expandidos: 5897848
+  Nos gerados   : 11832331
+  Iteracoes     : 10
+  Tempo         : 6327.162 ms
+  Fator b*      : 1.299
+======================================================================
+======================================================================
+Instancia #22  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   3   9   1
+   15   8   4   5
+   11   7  10  13
+    _   2  12   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RRULLDRUUURDLLURRRDLLLDRULURRRDLDRDLLURRULLLURRDDDRULDLUUUL
+  Custo         : 59 movimentos
+  Nos expandidos: 37270510
+  Nos gerados   : 73432995
+  Iteracoes     : 8
+  Tempo         : 42296.565 ms
+  Fator b*      : 1.311
+======================================================================
+======================================================================
+Instancia #23  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   9   3  11
+    _  13   2  14
+    5   6   4   7
+    8  15   1  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDDRDLURRUULDLLDRURDDRULLDRRUULLULDDRUULDDDRUUUL
+  Custo         : 49 movimentos
+  Nos expandidos: 202598
+  Nos gerados   : 400590
+  Iteracoes     : 7
+  Tempo         : 199.961 ms
+  Fator b*      : 1.241
+======================================================================
+======================================================================
+Instancia #24  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   3  14  13
+    4   1  10   8
+    5  12   9  11
+    2  15   6   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UUULLLDDRRDLURRUULLDDRRDLLLURDRUURDLUULDDDRURULLURDLLU
+  Custo         : 54 movimentos
+  Nos expandidos: 9216902
+  Nos gerados   : 18961703
+  Iteracoes     : 8
+  Tempo         : 11715.248 ms
+  Fator b*      : 1.310
+======================================================================
+======================================================================
+Instancia #25  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   4   2   7
+    1   _  10  15
+    6   9  14   8
+    3  13   5  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDDDRULURDLDRRURULLURDLDRDRUULLDDRURUULLLDRDLDRULUU
+  Custo         : 52 movimentos
+  Nos expandidos: 4530035
+  Nos gerados   : 8767186
+  Iteracoes     : 9
+  Tempo         : 6010.128 ms
+  Fator b*      : 1.306
+======================================================================
+======================================================================
+Instancia #26  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7   3  12
+   15  13  14   8
+    _  10   9   6
+    1   4   2  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDLDRUURURDLULDRURDLDDLUUURDDRDLLUULDDRUUURDDDLUUULDDRUUL
+  Custo         : 58 movimentos
+  Nos expandidos: 28573458
+  Nos gerados   : 56998816
+  Iteracoes     : 8
+  Tempo         : 33962.223 ms
+  Fator b*      : 1.312
+======================================================================
+======================================================================
+Instancia #27  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   1   8  15
+    2   6   _   3
+    9  12  10  13
+    4   7   5  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDDLDLULDRUULURDRDDLUURRDLUULDLDRDRUULDDRUURDDLUULUL
+  Custo         : 53 movimentos
+  Nos expandidos: 9290116
+  Nos gerados   : 18362086
+  Iteracoes     : 9
+  Tempo         : 12294.924 ms
+  Fator b*      : 1.318
+======================================================================
+======================================================================
+Instancia #28  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  14   6  12
+    4   5   1   _
+    9   3  10   2
+   15  11   8   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDDLURRDLDLLURRULULDDRUURRDDDLLURUURDDDLLUULDDRULUU
+  Custo         : 52 movimentos
+  Nos expandidos: 880010
+  Nos gerados   : 1745047
+  Iteracoes     : 9
+  Tempo         : 1027.511 ms
+  Fator b*      : 1.262
+======================================================================
+======================================================================
+Instancia #29  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   8   _   2
+   15   1   4  14
+    3  10   7   5
+   11  13   6  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DDLLUURRDDDRUULDLDRRULLLDRRULLUURDRRDLLDRRULUURDLLDLUU
+  Custo         : 54 movimentos
+  Nos expandidos: 2464939
+  Nos gerados   : 4711031
+  Iteracoes     : 8
+  Tempo         : 2678.196 ms
+  Fator b*      : 1.277
+======================================================================
+======================================================================
+Instancia #30  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  15   2   6
+    1  14   4   8
+    5   3   7   _
+   10  13   9  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LULDRULURDLDRURULLDLDDRRULLUURDRRDDLULLURDDLUUU
+  Custo         : 47 movimentos
+  Nos expandidos: 337668
+  Nos gerados   : 671179
+  Iteracoes     : 7
+  Tempo         : 422.036 ms
+  Fator b*      : 1.268
+======================================================================
+======================================================================
+Instancia #31  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   8  15  13
+    1   _   5   4
+    6   3   2  11
+    9   7  14  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LURDDLUURDRRULLDRDLDLUURDRRUULDDRDLURULLDDRRUULLUL
+  Custo         : 50 movimentos
+  Nos expandidos: 300776
+  Nos gerados   : 588771
+  Iteracoes     : 6
+  Tempo         : 376.567 ms
+  Fator b*      : 1.246
+======================================================================
+======================================================================
+Instancia #32  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  10   9   4
+   13   6   5   8
+    2  12   7   _
+    1   3  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LDLUUURDRDLLULURDLDDRUURDDLUUULDDRUURRDLDDLUUURDLULDRRRULLL
+  Custo         : 59 movimentos
+  Nos expandidos: 78692841
+  Nos gerados   : 157046466
+  Iteracoes     : 8
+  Tempo         : 94512.660 ms
+  Fator b*      : 1.329
+======================================================================
+======================================================================
+Instancia #33  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   3   5  15
+   11   6  13   9
+    _  10   2  12
+    4   1   7   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDRDRUULULDDDRRUUULLDLURDDLURRDLLDRRRUULULLDDDRRRULLDRUUULL
+  Custo         : 60 movimentos
+  Nos expandidos: 9143315
+  Nos gerados   : 17643455
+  Iteracoes     : 10
+  Tempo         : 10710.385 ms
+  Fator b*      : 1.273
+======================================================================
+======================================================================
+Instancia #34  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  11   7   8
+   13   2   5   4
+    1  10   3   9
+   14   _  12  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UURRULDDDLULURURDLDDLUUURDDRRULLLDRRRUULDLDRDLLURULU
+  Custo         : 52 movimentos
+  Nos expandidos: 654219
+  Nos gerados   : 1305202
+  Iteracoes     : 6
+  Tempo         : 897.927 ms
+  Fator b*      : 1.255
+======================================================================
+======================================================================
+Instancia #35  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   6  12  14
+    3   2  15   8
+    4   5  13   9
+    _   7  11  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URRUULDLDRRULURDRDDLULDRUURULLDDLDRURULLDRRRULDRDLUUULL
+  Custo         : 55 movimentos
+  Nos expandidos: 6104386
+  Nos gerados   : 11925069
+  Iteracoes     : 9
+  Tempo         : 7055.260 ms
+  Fator b*      : 1.293
+======================================================================
+======================================================================
+Instancia #36  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   6   _   4
+    7   3  15   1
+   13   9   8  11
+    2  14   5  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RDLLDRRULLLDDRRRULULDLUURDDDLUUURRRDLLLURRDLDRDLLUUU
+  Custo         : 52 movimentos
+  Nos expandidos: 3631613
+  Nos gerados   : 7130677
+  Iteracoes     : 8
+  Tempo         : 4336.711 ms
+  Fator b*      : 1.300
+======================================================================
+======================================================================
+Instancia #37  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8   1   7  12
+   11   _  10   5
+    9  15   6  13
+   14   2   3   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URRDLULDRDDRULLULDRURRDLLDLUUURDDDRRULLDRUUURDLULDDLURRULL
+  Custo         : 58 movimentos
+  Nos expandidos: 10527280
+  Nos gerados   : 20050252
+  Iteracoes     : 9
+  Tempo         : 9599.271 ms
+  Fator b*      : 1.288
+======================================================================
+======================================================================
+Instancia #38  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  15   8   2
+   13   6   3  12
+   11   _   4  10
+    9   5   1  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RDRUULLDLURRDLUURDLULDRURRDLDRULLDDRRUULLDRDLULDRULUU
+  Custo         : 53 movimentos
+  Nos expandidos: 2288578
+  Nos gerados   : 4523766
+  Iteracoes     : 6
+  Tempo         : 2635.498 ms
+  Fator b*      : 1.281
+======================================================================
+======================================================================
+Instancia #39  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   _   4  10
+    1  14  15   3
+   12   6   5   7
+   11  13   8   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DDRDLLURRULURDLLURDLDRDRUUURDDDLULURURDDLURULDLLU
+  Custo         : 49 movimentos
+  Nos expandidos: 1635546
+  Nos gerados   : 3374115
+  Iteracoes     : 8
+  Tempo         : 2077.222 ms
+  Fator b*      : 1.300
+======================================================================
+======================================================================
+Instancia #40  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   5   1  14
+    4  12  10   _
+    2   7  13   3
+    9  15   6   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDDLURRDDLURDLLURUULLDDRUURRDDDLUULLDDRURULURDRDLLLUU
+  Custo         : 54 movimentos
+  Nos expandidos: 6423390
+  Nos gerados   : 12974587
+  Iteracoes     : 9
+  Tempo         : 7915.118 ms
+  Fator b*      : 1.301
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_03.txt  |  20 instancias  |  Algoritmo: idastar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #41  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  13  10   9
+   11   3  15   6
+    _   1   2  14
+   12   5   4   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UURDDRUULDDLDRRURDLULDLUUURDDDLUURRRULDRDLULDLDRURUULL
+  Custo         : 54 movimentos
+  Nos expandidos: 7758515
+  Nos gerados   : 15981413
+  Iteracoes     : 7
+  Tempo         : 8599.754 ms
+  Fator b*      : 1.306
+======================================================================
+======================================================================
+Instancia #42  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   5   7   2
+    9  14  12  13
+    _   3   6  11
+    8   1  15  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RRURDDLUULDLURDDRUULDLDRRURULULDLURRRDLLUL
+  Custo         : 42 movimentos
+  Nos expandidos: 123159
+  Nos gerados   : 249535
+  Iteracoes     : 6
+  Tempo         : 99.779 ms
+  Fator b*      : 1.274
+======================================================================
+======================================================================
+Instancia #43  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11  15  14  13
+    1   9  10   4
+    3   6   2  12
+    7   5   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UUULLLDDDRUULDRRRUULLDDDRRUUULLDDLDRURULLDRDRRUUULDLLDDRRRUULULL
+  Custo         : 64 movimentos
+  Nos expandidos: 5137793
+  Nos gerados   : 9609075
+  Iteracoes     : 5
+  Tempo         : 4855.351 ms
+  Fator b*      : 1.241
+======================================================================
+======================================================================
+Instancia #44  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   9   _   6
+    8   3   5  14
+    2   4  11   7
+   10   1  15  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DLDLUURDDLUURRDDDRUUULLDDDLUURDDRURDLUUULDRRDLLLUU
+  Custo         : 50 movimentos
+  Nos expandidos: 887702
+  Nos gerados   : 1727681
+  Iteracoes     : 7
+  Tempo         : 841.869 ms
+  Fator b*      : 1.275
+======================================================================
+======================================================================
+Instancia #45  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14   9   7
+   12  15   _   4
+    1   8   5   6
+   11  10   2  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLDRUULDDRDLURRURDLDLUURDDRULLDRULLURRULDRDLURRULLL
+  Custo         : 51 movimentos
+  Nos expandidos: 755769
+  Nos gerados   : 1497003
+  Iteracoes     : 7
+  Tempo         : 665.886 ms
+  Fator b*      : 1.265
+======================================================================
+======================================================================
+Instancia #46  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8   4   6   1
+   14  12   2  15
+   13  10   9   5
+    3   7   _  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URULDDLLUURRDDLULUURDRDDRULUURDDLDLUUURRDDLDLLUUU
+  Custo         : 49 movimentos
+  Nos expandidos: 700820
+  Nos gerados   : 1347784
+  Iteracoes     : 5
+  Tempo         : 919.327 ms
+  Fator b*      : 1.276
+======================================================================
+======================================================================
+Instancia #47  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  10   1  14
+   15   8   3   5
+   13   _   2   7
+    4   9  11  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UURDRULDDLULURRDLDRURDLDRULULDDRULLDRUULDRRULUL
+  Custo         : 47 movimentos
+  Nos expandidos: 115832
+  Nos gerados   : 233249
+  Iteracoes     : 7
+  Tempo         : 143.589 ms
+  Fator b*      : 1.237
+======================================================================
+======================================================================
+Instancia #48  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  11   4   6
+    7   3  10   9
+    2  12  15  13
+    _   1   5  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RULDRRURDLURULLDDRURULLURDLLURRRDLLDLURDRRULULDLU
+  Custo         : 49 movimentos
+  Nos expandidos: 121171
+  Nos gerados   : 245465
+  Iteracoes     : 6
+  Tempo         : 152.576 ms
+  Fator b*      : 1.227
+======================================================================
+======================================================================
+Instancia #49  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   _   2   4
+    5   1   6  12
+   11  13   9   7
+   15   3  14   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DLURDRRULLDRRDDLLLUURRDRDLLULURDRRDLLLURDRULURRDLLUURRDLLUL
+  Custo         : 59 movimentos
+  Nos expandidos: 163604409
+  Nos gerados   : 323624274
+  Iteracoes     : 12
+  Tempo         : 187517.041 ms
+  Fator b*      : 1.347
+======================================================================
+======================================================================
+Instancia #50  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   5  13  11
+    2  10   _   9
+    7   8   4   3
+   14   6  15   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRDLLULUURRDDLLURURDRULDDRULDLDLURULURRDDDLUUURDDLULU
+  Custo         : 53 movimentos
+  Nos expandidos: 1343576
+  Nos gerados   : 2654909
+  Iteracoes     : 7
+  Tempo         : 1480.591 ms
+  Fator b*      : 1.267
+======================================================================
+======================================================================
+Instancia #51  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   2   8   4
+   15   _   1  14
+   11  13   3   6
+    9   7   5  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDDRULDDLLUUURRRDLLURDDDRULLLDRRULLUURDRRDLLLDRRRULLLUU
+  Custo         : 56 movimentos
+  Nos expandidos: 3264531
+  Nos gerados   : 6335733
+  Iteracoes     : 7
+  Tempo         : 3287.199 ms
+  Fator b*      : 1.272
+======================================================================
+======================================================================
+Instancia #52  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   8   _  12
+    3   7   6   2
+    1  14   4  11
+   15  13   9   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RDLLLDDRURULURRDLLULDRDLURRDLUURRDDDLURDLLLURRRULLDRUULL
+  Custo         : 56 movimentos
+  Nos expandidos: 34403577
+  Nos gerados   : 66465121
+  Iteracoes     : 8
+  Tempo         : 36659.837 ms
+  Fator b*      : 1.330
+======================================================================
+======================================================================
+Instancia #53  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   9  12  13
+   15   4   8  10
+    _   2   1   7
+    3  11   5   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UURDDLUURDRULDRDRUULDDDLUUURDRDDLLULDRULURDRULDRRULURDLDRDLLULUU
+  Custo         : 64 movimentos
+  Nos expandidos: 66325877
+  Nos gerados   : 129308778
+  Iteracoes     : 8
+  Tempo         : 58365.490 ms
+  Fator b*      : 1.295
+======================================================================
+======================================================================
+Instancia #54  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  11   _   8
+   10   2  13  15
+    5   4   7   3
+    6   9  14   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRDDLUUURDDLULURDLDRDLULDRRRULURDLLLUURDRDLLUURDRDLDLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 7644837
+  Nos gerados   : 14856299
+  Iteracoes     : 8
+  Tempo         : 6406.493 ms
+  Fator b*      : 1.292
+======================================================================
+======================================================================
+Instancia #55  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   8  14   3
+    9   1   _   7
+   15   5   4  10
+   12   2   6  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DLDRULLUURDRULDRDDLUULURRDDDLUURDRDLLULUU
+  Custo         : 41 movimentos
+  Nos expandidos: 37017
+  Nos gerados   : 77633
+  Iteracoes     : 6
+  Tempo         : 35.534 ms
+  Fator b*      : 1.242
+======================================================================
+======================================================================
+Instancia #56  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  15   2   5
+   11   6   4   7
+   12   9   1   _
+   13  14  10   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UULDLURDLDRURDDLURDLLLURRULLDRRULULDRURRDLLURDLDRRUULLL
+  Custo         : 55 movimentos
+  Nos expandidos: 73538508
+  Nos gerados   : 145478984
+  Iteracoes     : 12
+  Tempo         : 66676.727 ms
+  Fator b*      : 1.357
+======================================================================
+======================================================================
+Instancia #57  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5  11   6   9
+    4  13  12   _
+    8   2  15  10
+    1   7   3  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DLULDDRUURULLDDDRULLDRRRUULDRULURDLLLDRRRULULLDRUL
+  Custo         : 50 movimentos
+  Nos expandidos: 1517456
+  Nos gerados   : 3063963
+  Iteracoes     : 8
+  Tempo         : 1334.626 ms
+  Fator b*      : 1.290
+======================================================================
+======================================================================
+Instancia #58  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   _  15   8
+    4   6   1  14
+   10  11   3   9
+    7  12   2  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRDDRUUULDDLLDRULURDDRRUUULDDRULLDRDRUULLULDDRRULUL
+  Custo         : 51 movimentos
+  Nos expandidos: 807123
+  Nos gerados   : 1671110
+  Iteracoes     : 6
+  Tempo         : 719.160 ms
+  Fator b*      : 1.266
+======================================================================
+======================================================================
+Instancia #59  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15  14   6   7
+   10   1   _  11
+   12   8   4   9
+    2   5  13   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDDRRDLLLURULURDLDRDRURULLDDRRULUULDDDRUUURDDDLUUURDLULL
+  Custo         : 57 movimentos
+  Nos expandidos: 29775340
+  Nos gerados   : 57955384
+  Iteracoes     : 10
+  Tempo         : 26873.899 ms
+  Fator b*      : 1.319
+======================================================================
+======================================================================
+Instancia #60  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11  14  13   1
+    2   3  12   4
+   15   7   9   5
+   10   6   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULUULDRRULLLDRRDLLURRRULLLDRRDLDRRUULULDDDRRULULDDLUURDDRRULLDLUUU
+  Custo         : 66 movimentos
+  Nos expandidos: 128724314
+  Nos gerados   : 248136038
+  Iteracoes     : 10
+  Tempo         : 104525.058 ms
+  Fator b*      : 1.298
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_04.txt  |  20 instancias  |  Algoritmo: idastar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #61  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  13   3   2
+   11   9   5  10
+    1   7  12  14
+    8   4   _  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULULDRRRUULDLDDRURULLULDDRULDDRURRULDLUURDLUL
+  Custo         : 45 movimentos
+  Nos expandidos: 353133
+  Nos gerados   : 700605
+  Iteracoes     : 6
+  Tempo         : 350.892 ms
+  Fator b*      : 1.285
+======================================================================
+======================================================================
+Instancia #62  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   6  12   _
+   14   2   9  13
+   11   8   3  15
+    7  10   1   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLDRDDRUUULDDLLURRRULLDDRULDRDLULDRULURDRRULLDRRULDDLULUU
+  Custo         : 57 movimentos
+  Nos expandidos: 12678220
+  Nos gerados   : 25162938
+  Iteracoes     : 7
+  Tempo         : 11509.415 ms
+  Fator b*      : 1.298
+======================================================================
+======================================================================
+Instancia #63  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  10   9  11
+   14   1   7  15
+   13   4   _  12
+    6   2   5   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RUULDRULLDDRDRUULDDLULUURRDDLLDRURDLULURURDDRUULDLDRULUL
+  Custo         : 56 movimentos
+  Nos expandidos: 8339365
+  Nos gerados   : 16059243
+  Iteracoes     : 7
+  Tempo         : 9630.757 ms
+  Fator b*      : 1.295
+======================================================================
+======================================================================
+Instancia #64  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   2  14   _
+    7   8   6   3
+   11  12  13  15
+    4  10   9   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DLDDRULDLULURDRULDLURDLDRRURULULLDDRRULDDRURULDLUUL
+  Custo         : 51 movimentos
+  Nos expandidos: 17092545
+  Nos gerados   : 35727031
+  Iteracoes     : 9
+  Tempo         : 24446.161 ms
+  Fator b*      : 1.350
+======================================================================
+======================================================================
+Instancia #65  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   8   3   2
+   10  12   4   6
+   11  13   5  15
+    _   1   9  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDLUURDLURRULLDRURRDLLURRDLDLURDDLLURRDRULUULL
+  Custo         : 47 movimentos
+  Nos expandidos: 1032425
+  Nos gerados   : 2087869
+  Iteracoes     : 7
+  Tempo         : 1291.446 ms
+  Fator b*      : 1.301
+======================================================================
+======================================================================
+Instancia #66  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   6  14  12
+    3   5   1  15
+    8   _  10  13
+    9   7   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URULDLURDDRRUULLDLDRRDLURRDLUURDDLUULDRURULDRDLDLULDRRULLURUL
+  Custo         : 61 movimentos
+  Nos expandidos: 195896756
+  Nos gerados   : 387362903
+  Iteracoes     : 10
+  Tempo         : 226466.183 ms
+  Fator b*      : 1.337
+======================================================================
+======================================================================
+Instancia #67  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   1   2   4
+    8   3   6  11
+   10  15   _   5
+   14  12  13   9
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRULLLUURRDLLDDRRURDLURULLURRDLULDRDLLURRDLDRUUULL
+  Custo         : 50 movimentos
+  Nos expandidos: 18650316
+  Nos gerados   : 38844758
+  Iteracoes     : 10
+  Tempo         : 26565.276 ms
+  Fator b*      : 1.361
+======================================================================
+======================================================================
+Instancia #68  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   3   1  13
+   12  10   5   2
+    8   _   6  11
+   14  15   4   9
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UURDLLURRDDDLUULDRRURULDRDDLUULDRRULDDLLUURRDDLUUUL
+  Custo         : 51 movimentos
+  Nos expandidos: 3631471
+  Nos gerados   : 7256594
+  Iteracoes     : 9
+  Tempo         : 4844.359 ms
+  Fator b*      : 1.307
+======================================================================
+======================================================================
+Instancia #69  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6   _   5  15
+    1  14   4   9
+    2  13   8  10
+   11  12   7   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LDDRDLURULURDRULLDRRRULLDRRDDLLURURDDLUUURDDDLLLURUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 2375641
+  Nos gerados   : 4560287
+  Iteracoes     : 8
+  Tempo         : 3121.476 ms
+  Fator b*      : 1.282
+======================================================================
+======================================================================
+Instancia #70  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15   1   3  12
+    4   _   6   5
+    2   8  14   9
+   13  10   7  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDDRRURULDLURDRDLDLUURDLULDRDRURULLURDDRDLLURDLLUUU
+  Custo         : 52 movimentos
+  Nos expandidos: 18366462
+  Nos gerados   : 36435264
+  Iteracoes     : 11
+  Tempo         : 25990.166 ms
+  Fator b*      : 1.344
+======================================================================
+======================================================================
+Instancia #71  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7   _  11
+   12   1   9  10
+   15   6   2   3
+    8   4  13  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DDLLURRULDRDLURRDLURULDLDDLURDRRUUULLLDDRUUL
+  Custo         : 44 movimentos
+  Nos expandidos: 98193
+  Nos gerados   : 189759
+  Iteracoes     : 6
+  Tempo         : 94.523 ms
+  Fator b*      : 1.252
+======================================================================
+======================================================================
+Instancia #72  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  15  11  10
+    4   5  14   _
+   13   7   1   2
+    9   8   3   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULLLDRDDLURRURDLUULDDRDRUULULDRDRUULDDDRUUULDDLULDRDLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 25969448
+  Nos gerados   : 49451474
+  Iteracoes     : 9
+  Tempo         : 31812.518 ms
+  Fator b*      : 1.323
+======================================================================
+======================================================================
+Instancia #73  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  14  10   5
+   15   8   7   1
+    3   4   2   _
+   12   9  11  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LUURDDLLLURDRULDLURURRDLDLUULDRURRDDLDRULLDRUULLU
+  Custo         : 49 movimentos
+  Nos expandidos: 554601
+  Nos gerados   : 1116419
+  Iteracoes     : 6
+  Tempo         : 804.041 ms
+  Fator b*      : 1.269
+======================================================================
+======================================================================
+Instancia #74  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  13   4  11
+   15   8   6   9
+    _   7   3   1
+    2  10  12   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UURRDDLLDRULUURRDDDLLUURDRRDLLLURRRUULLDDRRULULDDRDLLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 148315
+  Nos gerados   : 287687
+  Iteracoes     : 6
+  Tempo         : 202.946 ms
+  Fator b*      : 1.198
+======================================================================
+======================================================================
+Instancia #75  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   4   _  10
+    6   5   1   3
+    9   2  13  15
+   12   7   8  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DDLULURDLDRDRRULLURRDLDLUUURDRULDRDLDLURULLDRULU
+  Custo         : 48 movimentos
+  Nos expandidos: 3112536
+  Nos gerados   : 6399054
+  Iteracoes     : 8
+  Tempo         : 4183.212 ms
+  Fator b*      : 1.326
+======================================================================
+======================================================================
+Instancia #76  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15  10   8   3
+    _   6   9   5
+    1  14  13  11
+    7   2  12   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDDLURDDRRUULULDDLDRURDLULUURDRDLLURRRDLLLURRRDDLULURULL
+  Custo         : 57 movimentos
+  Nos expandidos: 9145392
+  Nos gerados   : 18474127
+  Iteracoes     : 8
+  Tempo         : 11312.506 ms
+  Fator b*      : 1.291
+======================================================================
+======================================================================
+Instancia #77  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _  13   2   4
+   12  14   6   9
+   15   1  10   3
+   11   5   8   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRURRDDLLDLUURURRDLDDLLUUURDDRRDLLLUURRULDRRDDLLLURULU
+  Custo         : 54 movimentos
+  Nos expandidos: 2934209
+  Nos gerados   : 5809263
+  Iteracoes     : 9
+  Tempo         : 3924.022 ms
+  Fator b*      : 1.281
+======================================================================
+======================================================================
+Instancia #78  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14  13   6
+    4  15   8   9
+    5  12  10   _
+    2   7   1  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LDLUUULDDDRULURDRUULDDRURULLDLDRRDLUURRDLLURRDDLUULLU
+  Custo         : 53 movimentos
+  Nos expandidos: 1233601
+  Nos gerados   : 2438202
+  Iteracoes     : 7
+  Tempo         : 1608.445 ms
+  Fator b*      : 1.265
+======================================================================
+======================================================================
+Instancia #79  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _   1   9   7
+   11  13   5   3
+   14  12   4   2
+    8   6  10  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RRDDDLULDRUULDRURDLLURRRDLDLUUURDRULDDLUUL
+  Custo         : 42 movimentos
+  Nos expandidos: 48744
+  Nos gerados   : 98967
+  Iteracoes     : 7
+  Tempo         : 73.075 ms
+  Fator b*      : 1.244
+======================================================================
+======================================================================
+Instancia #80  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   _  15   8
+   13  12   3   5
+   10   1   4   6
+   14   9   7   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DDLUURDRURDDLULLURRRDDDLULUURDRDDLULDLUURRRULDRDLDLLUURUL
+  Custo         : 57 movimentos
+  Nos expandidos: 4474093
+  Nos gerados   : 8806574
+  Iteracoes     : 8
+  Tempo         : 4762.497 ms
+  Fator b*      : 1.273
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_05.txt  |  20 instancias  |  Algoritmo: idastar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #81  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   _   9  12
+   11   6   3   5
+   15   8   1  10
+    4  14   2   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RRDLDDLULUURRDDLLDRRURDLULUURRDDLLULURRDDDLUULDDRUUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 1148638
+  Nos gerados   : 2260109
+  Iteracoes     : 7
+  Tempo         : 1115.960 ms
+  Fator b*      : 1.263
+======================================================================
+======================================================================
+Instancia #82  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  10   2   1
+   13   9   8  11
+    7   3   6  12
+   15   5   4   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UULDLDRRULURDLLLDRRULLDRUULDRURULLDRURRDDLDLUUURDDLURRDDLULLUU
+  Custo         : 62 movimentos
+  Nos expandidos: 72543892
+  Nos gerados   : 137264974
+  Iteracoes     : 10
+  Tempo         : 76574.767 ms
+  Fator b*      : 1.308
+======================================================================
+======================================================================
+Instancia #83  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   3   9   1
+    4   5  10   2
+    6  11  15   _
+   14   7  13   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LLDRRULUULDDDRUUURDLLLURDDLUURRRDLDLDLURURDDLUULU
+  Custo         : 49 movimentos
+  Nos expandidos: 1111423
+  Nos gerados   : 2137213
+  Iteracoes     : 7
+  Tempo         : 1127.567 ms
+  Fator b*      : 1.289
+======================================================================
+======================================================================
+Instancia #84  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15   8  10   7
+    _  12  14   1
+    5   9   6   3
+   13  11   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URRRDLDDLUULDRURDLUURDRDDLUURDDLULUURRDLLLURRRDLDLDLUUU
+  Custo         : 55 movimentos
+  Nos expandidos: 17350105
+  Nos gerados   : 34106514
+  Iteracoes     : 7
+  Tempo         : 20920.914 ms
+  Fator b*      : 1.320
+======================================================================
+======================================================================
+Instancia #85  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   7  13  10
+    1   2   9   6
+   12   8  14   5
+    3   _  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : LURDRUUULDDRULLDRRRUULDRDDLLURDRULURULLDDLUU
+  Custo         : 44 movimentos
+  Nos expandidos: 279850
+  Nos gerados   : 571932
+  Iteracoes     : 7
+  Tempo         : 255.887 ms
+  Fator b*      : 1.285
+======================================================================
+======================================================================
+Instancia #86  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6   _   5  10
+   11  12   9   2
+    1   7   4   3
+   14   8  13  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRDLULDRUURRDDLLURULLDDDRULURURRDDLLLDRRUULUL
+  Custo         : 45 movimentos
+  Nos expandidos: 126101
+  Nos gerados   : 255188
+  Iteracoes     : 5
+  Tempo         : 147.492 ms
+  Fator b*      : 1.253
+======================================================================
+======================================================================
+Instancia #87  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   5  11  10
+   13   _   2   1
+    8   6  14  12
+    4   7   3  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDRULDLDRDLUUURDDRULLDRDLULUURRRDLDLLDRURRULLLDRUUL
+  Custo         : 52 movimentos
+  Nos expandidos: 3839856
+  Nos gerados   : 7460884
+  Iteracoes     : 9
+  Tempo         : 4116.348 ms
+  Fator b*      : 1.301
+======================================================================
+======================================================================
+Instancia #88  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15   2  12  11
+   14  13   9   5
+    1   3   8   7
+    _  10   6   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UUURDDRDRULDLULDRURULLDRUURDDLUULDDRURRDDLURDLLULDRUURRULDDRULULL
+  Custo         : 65 movimentos
+  Nos expandidos: 214970106
+  Nos gerados   : 407598277
+  Iteracoes     : 11
+  Tempo         : 199457.478 ms
+  Fator b*      : 1.314
+======================================================================
+======================================================================
+Instancia #89  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   1   7   4
+   10  13   3   8
+    9  14   _  15
+    6   5   2  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRUULURDDLURDLLDRULULURDLDDRUURDLLURURDRDLLUURDDLLURUL
+  Custo         : 54 movimentos
+  Nos expandidos: 8291058
+  Nos gerados   : 17030713
+  Iteracoes     : 8
+  Tempo         : 7626.310 ms
+  Fator b*      : 1.308
+======================================================================
+======================================================================
+Instancia #90  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   4   7   1
+   11  12  14  15
+   10  13   8   6
+    2   _   9   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UULDRRURDLDLLURRULLDRDRURDLUURDLLURURDLDLLUURRDLLU
+  Custo         : 50 movimentos
+  Nos expandidos: 373443
+  Nos gerados   : 727070
+  Iteracoes     : 6
+  Tempo         : 291.514 ms
+  Fator b*      : 1.252
+======================================================================
+======================================================================
+Instancia #91  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   7   5   2
+   14  15  12  10
+   11   3   6   1
+    8  13   _   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULURRDLLLURRRDLLLDRRRULLDRULUURDLURRDLDLLUURDDDLUURDLURUL
+  Custo         : 57 movimentos
+  Nos expandidos: 57775358
+  Nos gerados   : 113927772
+  Iteracoes     : 9
+  Tempo         : 49032.113 ms
+  Fator b*      : 1.336
+======================================================================
+======================================================================
+Instancia #92  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3   2   7   9
+    _  15  12   4
+    6  11   5  14
+    8  13  10   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URDRDLLDRRRULDLUULDRRURULLDDDLUURRULLDRDRURDLULDRDRUUULLL
+  Custo         : 57 movimentos
+  Nos expandidos: 31465835
+  Nos gerados   : 60604122
+  Iteracoes     : 10
+  Tempo         : 25972.226 ms
+  Fator b*      : 1.321
+======================================================================
+======================================================================
+Instancia #93  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   9  14   6
+   12   8   1   2
+    3   4   _   7
+    5  10  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UULDLDRURDDLUUULDDDRUUULDDRURULDRRULDRDLDLUULU
+  Custo         : 46 movimentos
+  Nos expandidos: 169161
+  Nos gerados   : 350022
+  Iteracoes     : 7
+  Tempo         : 151.897 ms
+  Fator b*      : 1.255
+======================================================================
+======================================================================
+Instancia #94  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7  11   8
+    _  14   9  13
+   10  12   3  15
+    6   1   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DDRUURDRUULLDLDDRRURDLULDRURUULDDRUULDLLDRRULULDDRUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 33788
+  Nos gerados   : 67308
+  Iteracoes     : 5
+  Tempo         : 25.521 ms
+  Fator b*      : 1.174
+======================================================================
+======================================================================
+Instancia #95  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   3   6  13
+    7  15   9   _
+   10   5   8  11
+    2  12   1  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : ULDLDLDRUULDRRURDLUULDLDRRDLURUULDDRDRUUULDRULLDLU
+  Custo         : 50 movimentos
+  Nos expandidos: 428913
+  Nos gerados   : 852551
+  Iteracoes     : 8
+  Tempo         : 463.302 ms
+  Fator b*      : 1.256
+======================================================================
+======================================================================
+Instancia #96  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   7  15  14
+    2   6   4   9
+   12  11  13   3
+    _   8   5  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : URULDRDRURUULLDRDLULDRRRUULDLLDRDRRUULLDRDRUUULLL
+  Custo         : 49 movimentos
+  Nos expandidos: 552905
+  Nos gerados   : 1106346
+  Iteracoes     : 7
+  Tempo         : 512.282 ms
+  Fator b*      : 1.269
+======================================================================
+======================================================================
+Instancia #97  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9  14   5   7
+    8  15   1   2
+   10   4  13   6
+   12   _  11   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : UUURRDDDLULDRULURDLLURRRDDLUUULLDRURRDLDLUUL
+  Custo         : 44 movimentos
+  Nos expandidos: 138354
+  Nos gerados   : 278721
+  Iteracoes     : 6
+  Tempo         : 130.126 ms
+  Fator b*      : 1.263
+======================================================================
+======================================================================
+Instancia #98  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _  11   3  12
+    5   2   1   9
+    8  10  14  15
+    7   4  13   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : RDRRULLDLURDRRDLLDLURULDRDRRULULDRDLURRULLDLDRRRUULLUL
+  Custo         : 54 movimentos
+  Nos expandidos: 63079681
+  Nos gerados   : 127694049
+  Iteracoes     : 11
+  Tempo         : 66070.186 ms
+  Fator b*      : 1.361
+======================================================================
+======================================================================
+Instancia #99  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  15   4   _
+   10   9   2   5
+   12  11  13   6
+    1   3  14   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DLULDRURDDDLULDLUURULDRDDRURULLDRRULULDDLURRURDLDDRULLLUU
+  Custo         : 57 movimentos
+  Nos expandidos: 11029483
+  Nos gerados   : 22218395
+  Iteracoes     : 10
+  Tempo         : 11326.103 ms
+  Fator b*      : 1.295
+======================================================================
+======================================================================
+Instancia #100  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   4   _   8
+    6  10   5  13
+   12   7  14   3
+    1   2   9  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> IDA* com Linear Conflict
+  Algoritmo     : IDA* + LinearConflict
+  Solucao       : DRDLUURDLLULDRURDLULDRDDRURULLDDLURDRURULULDDRUULDDLUU
+  Custo         : 54 movimentos
+  Nos expandidos: 16634512
+  Nos gerados   : 34119126
+  Iteracoes     : 8
+  Tempo         : 17011.263 ms
+  Fator b*      : 1.326
+======================================================================

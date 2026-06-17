@@ -1,0 +1,2440 @@
+﻿Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_01.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #1  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  13  15   7
+   11  12   9   5
+    6   _   2   1
+    4   8  10   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULDDRUUULDDDRUURRDLDLUURULLDRDRUURDDDLUUURDDDLULUURRDLLLU
+  Custo         : 57 movimentos
+  Nos expandidos: 1030652
+  Nos gerados   : 3025006
+  Mem pico (KB) : 67139
+  Tempo         : 4340.341 ms
+  Fator b*      : 1.239
+======================================================================
+======================================================================
+Instancia #2  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   5   4  10
+    9  12   8  14
+    2   3   7   1
+    _  15  11   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UURRDLLUURRDDRUULDDRDLLLURDLUURDLDRULUURDRRDDLUURULLDLU
+  Custo         : 55 movimentos
+  Nos expandidos: 1094203
+  Nos gerados   : 3295274
+  Mem pico (KB) : 73210
+  Tempo         : 4333.261 ms
+  Fator b*      : 1.251
+======================================================================
+======================================================================
+Instancia #3  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   7   8   2
+   13  11  10   4
+    9  12   5   _
+    3   6   1  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULDDLURULDRRULULDDLUURDRDLLURDLDRUURDDLULURRDLURDRULURDLLUL
+  Custo         : 59 movimentos
+  Nos expandidos: 9250491
+  Nos gerados   : 27821440
+  Mem pico (KB) : 612531
+  Tempo         : 59567.595 ms
+  Fator b*      : 1.279
+======================================================================
+======================================================================
+Instancia #4  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5  12  10   7
+   15  11  14   _
+    8   2   1  13
+    3   4   9   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLURDDLULDRURDLDLUURRULDDDRURDLUURDLUULLDRDDRUULURDRULLL
+  Custo         : 56 movimentos
+  Nos expandidos: 902232
+  Nos gerados   : 2656772
+  Mem pico (KB) : 58827
+  Tempo         : 3376.356 ms
+  Fator b*      : 1.241
+======================================================================
+======================================================================
+Instancia #5  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   7  14  13
+   10   3   9  12
+   11   5   6  15
+    1   2   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UUULLDDLURDRRUULDLDDRURULULDDLDRRURUULLDDLDRRUULDRUULDLU
+  Custo         : 56 movimentos
+  Nos expandidos: 536386
+  Nos gerados   : 1612654
+  Mem pico (KB) : 36310
+  Tempo         : 1885.339 ms
+  Fator b*      : 1.228
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_02.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #6  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   7   1   9
+   12   3   6  15
+    8  11   2   5
+   10   _   4  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRUULLURRDLDLLUURRDLDDRRULDLLUURDLURURRDLDLDRULURULL
+  Custo         : 52 movimentos
+  Nos expandidos: 157073
+  Nos gerados   : 467320
+  Mem pico (KB) : 10487
+  Tempo         : 653.346 ms
+  Fator b*      : 1.218
+======================================================================
+======================================================================
+Instancia #7  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    2  11  15   5
+   13   4   6   7
+   12   8  10   1
+    9   3  14   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLLUURDRRUULDRULLLDRRDDLULURRDDLURRULURDLDDRUULULDLU
+  Custo         : 52 movimentos
+  Nos expandidos: 2891644
+  Nos gerados   : 8660475
+  Mem pico (KB) : 187167
+  Tempo         : 31146.518 ms
+  Fator b*      : 1.294
+======================================================================
+======================================================================
+Instancia #8  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  11  15   3
+    8   _   4   2
+    6  13   9   5
+   14   1  10   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RULDLDRRUULDDDRUURDDLLLUUURRDLDLUURDRRDLLURDDLLUUU
+  Custo         : 50 movimentos
+  Nos expandidos: 580820
+  Nos gerados   : 1718050
+  Mem pico (KB) : 37971
+  Tempo         : 2268.462 ms
+  Fator b*      : 1.264
+======================================================================
+======================================================================
+Instancia #9  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14   9  11
+    5   4   8   2
+   13  12   6   7
+   10   1  15   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLLUURULDDRURDDLUURULDRDRUULDDRULDDLLURUURDLLU
+  Custo         : 46 movimentos
+  Nos expandidos: 24998
+  Nos gerados   : 74869
+  Mem pico (KB) : 1711
+  Tempo         : 88.759 ms
+  Fator b*      : 1.198
+======================================================================
+======================================================================
+Instancia #10  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  11   8   9
+    _  15   7  10
+    4   3   6  14
+    5  12   2   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DDRRRULDRUULULDRURDLDLUULDDRUURDDLDRULUURDDRDLLURRUULDDLULU
+  Custo         : 59 movimentos
+  Nos expandidos: 5164068
+  Nos gerados   : 15470384
+  Mem pico (KB) : 340987
+  Tempo         : 27517.841 ms
+  Fator b*      : 1.266
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_03.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #11  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   9  13  14
+    6   3   7  12
+   10   8   4   _
+   15   2  11   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLLLURRRULLDRDLLURULURRDDRUULDRDDLUULULDDRDRULUULDDDRUUUL
+  Custo         : 57 movimentos
+  Nos expandidos: 733141
+  Nos gerados   : 2171074
+  Mem pico (KB) : 48255
+  Tempo         : 3065.618 ms
+  Fator b*      : 1.231
+======================================================================
+======================================================================
+Instancia #12  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   1   9   6
+    4   8  12   5
+    7   2   3   _
+   10  11  13  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLLURRDLULDRDLUUURRDRDLLULDRUURRDDLLDRULURULL
+  Custo         : 45 movimentos
+  Nos expandidos: 11466
+  Nos gerados   : 34545
+  Mem pico (KB) : 790
+  Tempo         : 33.602 ms
+  Fator b*      : 1.181
+======================================================================
+======================================================================
+Instancia #13  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3   6   5   2
+   10   _  15  14
+    1   4  13  12
+    9   8  11   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LDRRRDLULDRUUULLDDRURRULLLDDDRRUURULDRDDLULLUU
+  Custo         : 46 movimentos
+  Nos expandidos: 80616
+  Nos gerados   : 236338
+  Mem pico (KB) : 5282
+  Tempo         : 256.400 ms
+  Fator b*      : 1.233
+======================================================================
+======================================================================
+Instancia #14  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   6   8   1
+   11   5  14  10
+    3   4   9  13
+   15   2   _  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RUULULDDLDRRULLUURDRDRULDLLDRRRULLULDRDRRULULLURRRDLLURDLLU
+  Custo         : 59 movimentos
+  Nos expandidos: 1357402
+  Nos gerados   : 3946873
+  Mem pico (KB) : 87441
+  Tempo         : 4678.445 ms
+  Fator b*      : 1.235
+======================================================================
+======================================================================
+Instancia #15  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  11   4  12
+    1   8   9  15
+    6   5  14   2
+    7   3  10   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLLURRDLUURDRULDDLUUURDLLURRRDLULDRDLULDDRULDRRRUULDLURDDLUULU
+  Custo         : 62 movimentos
+  Nos expandidos: 7829130
+  Nos gerados   : 23077662
+  Mem pico (KB) : 505809
+  Tempo         : 41747.861 ms
+  Fator b*      : 1.259
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_04.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #16  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   3   2   5
+   10   9  15   6
+    8  14  13  11
+   12   4   7   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLUUURRDLLLDRRDRUULDDRULDLUURURDDLLLURRULL
+  Custo         : 42 movimentos
+  Nos expandidos: 305506
+  Nos gerados   : 913047
+  Mem pico (KB) : 20076
+  Tempo         : 1888.745 ms
+  Fator b*      : 1.305
+======================================================================
+======================================================================
+Instancia #17  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15  14   _   4
+   11   1   6  13
+    7   5   8   9
+    3   2  10  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLDDDRURRUULLLDDRRURULLLDRRDDLLURDRRUUULLLDRDDRRUUULLDDLDRRRUUULLL
+  Custo         : 66 movimentos
+  Nos expandidos: 13850785
+  Nos gerados   : 40898676
+  Mem pico (KB) : 901204
+  Tempo         : 85893.999 ms
+  Fator b*      : 1.252
+======================================================================
+======================================================================
+Instancia #18  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6   _  14  12
+    1  15   9  10
+   11   4   7   2
+    8   3   5  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRDDLUULLDDRRULLDRDRUURDLLURDLDRRUULURDDLUULDDLDRRUUULL
+  Custo         : 55 movimentos
+  Nos expandidos: 289900
+  Nos gerados   : 853115
+  Mem pico (KB) : 19156
+  Tempo         : 889.298 ms
+  Fator b*      : 1.218
+======================================================================
+======================================================================
+Instancia #19  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  11   8   3
+   14   _   6  15
+    1   4  13   9
+    5  12   2  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LDRUURDLULDDDRURDRUULDDRULDLUUURDLULDDRRRULLLU
+  Custo         : 46 movimentos
+  Nos expandidos: 50056
+  Nos gerados   : 152848
+  Mem pico (KB) : 3491
+  Tempo         : 153.785 ms
+  Fator b*      : 1.219
+======================================================================
+======================================================================
+Instancia #20  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  12  11   3
+   13   7   9  15
+    2  14   8  10
+    4   1   5   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UULLLDDRUUULDDRRDLLURURULLDDRDRRUULLDRRULULDDRDLLUUU
+  Custo         : 52 movimentos
+  Nos expandidos: 538341
+  Nos gerados   : 1616398
+  Mem pico (KB) : 36165
+  Tempo         : 1904.560 ms
+  Fator b*      : 1.250
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_05.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #21  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   8  14   6
+   11   4   7   _
+    5   1  10  15
+    3  13   9   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DDLURULDLLDRULUURDRDLLUURDRDLDRRUULURDDLUULDDDRULDLUUU
+  Custo         : 54 movimentos
+  Nos expandidos: 1240702
+  Nos gerados   : 3730722
+  Mem pico (KB) : 82477
+  Tempo         : 12647.900 ms
+  Fator b*      : 1.259
+======================================================================
+======================================================================
+Instancia #22  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   3   9   1
+   15   8   4   5
+   11   7  10  13
+    _   2  12   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRULLDRUUURDLLURRRDLLLDRULURRRDLDRDLLURRULLLURRDDDRULDLUUUL
+  Custo         : 59 movimentos
+  Nos expandidos: 2028554
+  Nos gerados   : 5985140
+  Mem pico (KB) : 132281
+  Tempo         : 15794.286 ms
+  Fator b*      : 1.244
+======================================================================
+======================================================================
+Instancia #23  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   9   3  11
+    _  13   2  14
+    5   6   4   7
+    8  15   1  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : URDDRDLURRUULDLLDRURDDRULLDRRUULLULDDRUULDDDRUUUL
+  Custo         : 49 movimentos
+  Nos expandidos: 84719
+  Nos gerados   : 251843
+  Mem pico (KB) : 5654
+  Tempo         : 625.729 ms
+  Fator b*      : 1.217
+======================================================================
+======================================================================
+Instancia #24  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   3  14  13
+    4   1  10   8
+    5  12   9  11
+    2  15   6   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLURUULLDDDRULURDRURULLDRRDDLULULDRDRUUULDDRRULDDLUULU
+  Custo         : 54 movimentos
+  Nos expandidos: 1697079
+  Nos gerados   : 5150177
+  Mem pico (KB) : 113631
+  Tempo         : 14584.692 ms
+  Fator b*      : 1.267
+======================================================================
+======================================================================
+Instancia #25  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   4   2   7
+    1   _  10  15
+    6   9  14   8
+    3  13   5  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LURDLDDRRRUULLDDRRUULLLDRDRUULLDRDLURRRULLLURRDRULLL
+  Custo         : 52 movimentos
+  Nos expandidos: 1120288
+  Nos gerados   : 3306608
+  Mem pico (KB) : 72407
+  Tempo         : 7978.206 ms
+  Fator b*      : 1.269
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_06.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #26  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7   3  12
+   15  13  14   8
+    _  10   9   6
+    1   4   2  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RULDDRUULDDRURDLURURDDLUULDRUURDLULDRURDLULLDDRUULDDRDLUUU
+  Custo         : 58 movimentos
+  Nos expandidos: 5396444
+  Nos gerados   : 16120996
+  Mem pico (KB) : 354952
+  Tempo         : 29477.209 ms
+  Fator b*      : 1.272
+======================================================================
+======================================================================
+Instancia #27  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   1   8  15
+    2   6   _   3
+    9  12  10  13
+    4   7   5  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLURRRDLULDRDDLUULDDRUURDRDLLURRDLLUURULDRRDLLULDRUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 1415905
+  Nos gerados   : 4200838
+  Mem pico (KB) : 92003
+  Tempo         : 5709.560 ms
+  Fator b*      : 1.269
+======================================================================
+======================================================================
+Instancia #28  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  14   6  12
+    4   5   1   _
+    9   3  10   2
+   15  11   8   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLLUURRDDLDLLURUURDRDDLLURULULDDRUURRDDDLLUULDDRULUU
+  Custo         : 52 movimentos
+  Nos expandidos: 274399
+  Nos gerados   : 818199
+  Mem pico (KB) : 18172
+  Tempo         : 1088.307 ms
+  Fator b*      : 1.232
+======================================================================
+======================================================================
+Instancia #29  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   8   _   2
+   15   1   4  14
+    3  10   7   5
+   11  13   6  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLLURRDLDLURDRRULLDRDRUULLDDLUUURRRDLDLDRULLDRRRULLLUU
+  Custo         : 54 movimentos
+  Nos expandidos: 460244
+  Nos gerados   : 1344815
+  Mem pico (KB) : 29690
+  Tempo         : 4268.738 ms
+  Fator b*      : 1.235
+======================================================================
+======================================================================
+Instancia #30  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  15   2   6
+    1  14   4   8
+    5   3   7   _
+   10  13   9  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLUULDDDRUURDLDRULLURURDRULLLDRRRDDLULLURDDLUUU
+  Custo         : 47 movimentos
+  Nos expandidos: 67301
+  Nos gerados   : 200501
+  Mem pico (KB) : 4491
+  Tempo         : 331.981 ms
+  Fator b*      : 1.222
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_07.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #31  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   8  15  13
+    1   _   5   4
+    6   3   2  11
+    9   7  14  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LURDDLUURDRRULLDRDRUULDDRDLULDLUURDRRULLDDRRUULLUL
+  Custo         : 50 movimentos
+  Nos expandidos: 48123
+  Nos gerados   : 141818
+  Mem pico (KB) : 3179
+  Tempo         : 200.946 ms
+  Fator b*      : 1.197
+======================================================================
+======================================================================
+Instancia #32  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  10   9   4
+   13   6   5   8
+    2  12   7   _
+    1   3  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LDLUURRDLLLURRDLLDRUUULDDRUURRDLDDLUUURDDLDRULUULDRURDRULLL
+  Custo         : 59 movimentos
+  Nos expandidos: 4861227
+  Nos gerados   : 14549838
+  Mem pico (KB) : 320830
+  Tempo         : 26568.874 ms
+  Fator b*      : 1.264
+======================================================================
+======================================================================
+Instancia #33  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   3   5  15
+   11   6  13   9
+    _  10   2  12
+    4   1   7   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRDRUUULLDDDRRUUULLDDLDRRRULUULDLURRDLLDDRRUURDLLURDLDRUUULL
+  Custo         : 60 movimentos
+  Nos expandidos: 2172268
+  Nos gerados   : 6390233
+  Mem pico (KB) : 141527
+  Tempo         : 15487.443 ms
+  Fator b*      : 1.241
+======================================================================
+======================================================================
+Instancia #34  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  11   7   8
+   13   2   5   4
+    1  10   3   9
+   14   _  12  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULURRRULLLDRRDDLLUURDRRUULDRULLLDDRRRULULDDRDLLURULU
+  Custo         : 52 movimentos
+  Nos expandidos: 187311
+  Nos gerados   : 561306
+  Mem pico (KB) : 12728
+  Tempo         : 980.835 ms
+  Fator b*      : 1.222
+======================================================================
+======================================================================
+Instancia #35  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   6  12  14
+    3   2  15   8
+    4   5  13   9
+    _   7  11  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRUUULDDDRUURULLDDRULLDRRRULDRDLLLURDRUULDRRULLURRDLULL
+  Custo         : 55 movimentos
+  Nos expandidos: 1043227
+  Nos gerados   : 3082796
+  Mem pico (KB) : 68156
+  Tempo         : 6264.601 ms
+  Fator b*      : 1.249
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_08.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #36  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   6   _   4
+    7   3  15   1
+   13   9   8  11
+    2  14   5  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RDLLLDRRRULLURRDLDDLLUUURDDDLUURDRULURDLDDRRULDLLUUU
+  Custo         : 52 movimentos
+  Nos expandidos: 293302
+  Nos gerados   : 868482
+  Mem pico (KB) : 19295
+  Tempo         : 1135.264 ms
+  Fator b*      : 1.234
+======================================================================
+======================================================================
+Instancia #37  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8   1   7  12
+   11   _  10   5
+    9  15   6  13
+   14   2   3   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRULDRDLLURRDLDLUULDRURDDRULDLLUUURRDDLURRDLDLULURRRULDLUL
+  Custo         : 58 movimentos
+  Nos expandidos: 2704996
+  Nos gerados   : 7892071
+  Mem pico (KB) : 172461
+  Tempo         : 10398.509 ms
+  Fator b*      : 1.256
+======================================================================
+======================================================================
+Instancia #38  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  15   8   2
+   13   6   3  12
+   11   _   4  10
+    9   5   1  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RDRUULLDLURRDLUURDLULDRURRDLDRULLDDRRUULLDRDLULDRULUU
+  Custo         : 53 movimentos
+  Nos expandidos: 173298
+  Nos gerados   : 514383
+  Mem pico (KB) : 11488
+  Tempo         : 566.628 ms
+  Fator b*      : 1.215
+======================================================================
+======================================================================
+Instancia #39  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   _   4  10
+    1  14  15   3
+   12   6   5   7
+   11  13   8   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DDRDLLURRULURRDLLLURDLDRDRUURDDLULURURDDLURULDLLU
+  Custo         : 49 movimentos
+  Nos expandidos: 307112
+  Nos gerados   : 933734
+  Mem pico (KB) : 20761
+  Tempo         : 1339.520 ms
+  Fator b*      : 1.253
+======================================================================
+======================================================================
+Instancia #40  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   5   1  14
+    4  12  10   _
+    2   7  13   3
+    9  15   6   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLLUULDDRUURDLLURRRDLDDLLURRRDLURULULDDRUULLDDRDRUULLU
+  Custo         : 54 movimentos
+  Nos expandidos: 1642512
+  Nos gerados   : 4929470
+  Mem pico (KB) : 108474
+  Tempo         : 7527.353 ms
+  Fator b*      : 1.266
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_09.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #41  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  13  10   9
+   11   3  15   6
+    _   1   2  14
+   12   5   4   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRULDDRURULLLDRUURRDDDLULDLURUULDDDRUUURDRDLLUULDDRULU
+  Custo         : 54 movimentos
+  Nos expandidos: 1561211
+  Nos gerados   : 4719872
+  Mem pico (KB) : 105021
+  Tempo         : 16778.462 ms
+  Fator b*      : 1.265
+======================================================================
+======================================================================
+Instancia #42  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   5   7   2
+    9  14  12  13
+    _   3   6  11
+    8   1  15  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRURDDLUULDLURDDRUULDLDRRURULULDLURRRDLLUL
+  Custo         : 42 movimentos
+  Nos expandidos: 13585
+  Nos gerados   : 40955
+  Mem pico (KB) : 934
+  Tempo         : 63.210 ms
+  Fator b*      : 1.202
+======================================================================
+======================================================================
+Instancia #43  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11  15  14  13
+    1   9  10   4
+    3   6   2  12
+    7   5   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UUULLLDDDRRURUULLDLDRRULLDRRDRUUULDDLDRRUUULDLLDDRRRUULLULDDRULU
+  Custo         : 64 movimentos
+  Nos expandidos: 1402053
+  Nos gerados   : 4047947
+  Mem pico (KB) : 89686
+  Tempo         : 6396.385 ms
+  Fator b*      : 1.214
+======================================================================
+======================================================================
+Instancia #44  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   9   _   6
+    8   3   5  14
+    2   4  11   7
+   10   1  15  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLDLUURDDLUURRDRULLDDDLUURDRUULDRRDLDRULLDRRULLLUU
+  Custo         : 50 movimentos
+  Nos expandidos: 166761
+  Nos gerados   : 488564
+  Mem pico (KB) : 10834
+  Tempo         : 1688.957 ms
+  Fator b*      : 1.230
+======================================================================
+======================================================================
+Instancia #45  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14   9   7
+   12  15   _   4
+    1   8   5   6
+   11  10   2  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLDRUULDDRDLURRURDLDLUURDDRULLLURRULDDDRUULDRURULLL
+  Custo         : 51 movimentos
+  Nos expandidos: 81543
+  Nos gerados   : 241787
+  Mem pico (KB) : 5436
+  Tempo         : 773.879 ms
+  Fator b*      : 1.206
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_10.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #46  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8   4   6   1
+   14  12   2  15
+   13  10   9   5
+    3   7   _  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : URULDLDLUURDLUURDRDDLURDRULDLLUURURRDDLULURRDLLLU
+  Custo         : 49 movimentos
+  Nos expandidos: 125867
+  Nos gerados   : 368530
+  Mem pico (KB) : 8218
+  Tempo         : 485.966 ms
+  Fator b*      : 1.228
+======================================================================
+======================================================================
+Instancia #47  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  10   1  14
+   15   8   3   5
+   13   _   2   7
+    4   9  11  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULDRUURDRULDDLLUURRDRDLDRULULDDRULLDRUULDRRULUL
+  Custo         : 47 movimentos
+  Nos expandidos: 32741
+  Nos gerados   : 97894
+  Mem pico (KB) : 2209
+  Tempo         : 102.802 ms
+  Fator b*      : 1.201
+======================================================================
+======================================================================
+Instancia #48  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  11   4   6
+    7   3  10   9
+    2  12  15  13
+    _   1   5  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RULDRRRULDRUULLDDRURULLURDLLURRRDLLDLURDRRULULDLU
+  Custo         : 49 movimentos
+  Nos expandidos: 15709
+  Nos gerados   : 47277
+  Mem pico (KB) : 1082
+  Tempo         : 43.373 ms
+  Fator b*      : 1.171
+======================================================================
+======================================================================
+Instancia #49  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   _   2   4
+    5   1   6  12
+   11  13   9   7
+   15   3  14   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RDRULLDLURDRRDDLLLUURRDRDLLULURDRRDLLLURDRULURRDLLUURRDLULL
+  Custo         : 59 movimentos
+  Nos expandidos: 12424677
+  Nos gerados   : 36861779
+  Mem pico (KB) : 792016
+  Tempo         : 72944.283 ms
+  Fator b*      : 1.286
+======================================================================
+======================================================================
+Instancia #50  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   5  13  11
+    2  10   _   9
+    7   8   4   3
+   14   6  15   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRDLLULUURRDDLLURURDRULDDRULDLDLURULURRDDDLUUURDDLULU
+  Custo         : 53 movimentos
+  Nos expandidos: 393527
+  Nos gerados   : 1174224
+  Mem pico (KB) : 26349
+  Tempo         : 1482.834 ms
+  Fator b*      : 1.236
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_11.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #51  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   2   8   4
+   15   _   1  14
+   11  13   3   6
+    9   7   5  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LURRDDRULLURRDLDDRULLDRULLURURDDRULDLLDRRRULLLURULDRRULL
+  Custo         : 56 movimentos
+  Nos expandidos: 605117
+  Nos gerados   : 1775037
+  Mem pico (KB) : 39280
+  Tempo         : 2060.998 ms
+  Fator b*      : 1.231
+======================================================================
+======================================================================
+Instancia #52  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   8   _  12
+    3   7   6   2
+    1  14   4  11
+   15  13   9   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RDLLLDRRDRUULURDDLULULDRDDLURRDLLURRRDLLLUURURDLDRURULLL
+  Custo         : 56 movimentos
+  Nos expandidos: 1745961
+  Nos gerados   : 5115477
+  Mem pico (KB) : 111016
+  Tempo         : 19772.017 ms
+  Fator b*      : 1.256
+======================================================================
+======================================================================
+Instancia #53  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   9  12  13
+   15   4   8  10
+    _   2   1   7
+    3  11   5   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRULUURDDDLUUURDDRUULDDRURULLDDRDLLURRRDLLLUURRRDLULDRURDDLLULUU
+  Custo         : 64 movimentos
+  Nos expandidos: 12172594
+  Nos gerados   : 35727647
+  Mem pico (KB) : 777449
+  Tempo         : 62809.126 ms
+  Fator b*      : 1.259
+======================================================================
+======================================================================
+Instancia #54  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  11   _   8
+   10   2  13  15
+    5   4   7   3
+    6   9  14   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRDDLUUURDDLULURDLDRDLULDRRRULURDLLLUURDRDLLUURDRDLDLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 1170791
+  Nos gerados   : 3444646
+  Mem pico (KB) : 75604
+  Tempo         : 4136.597 ms
+  Fator b*      : 1.247
+======================================================================
+======================================================================
+Instancia #55  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   8  14   3
+    9   1   _   7
+   15   5   4  10
+   12   2   6  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLDRULLUURDRULDRDDLUULURRDDDLUURDRDLLULUU
+  Custo         : 41 movimentos
+  Nos expandidos: 22352
+  Nos gerados   : 68819
+  Mem pico (KB) : 1585
+  Tempo         : 67.188 ms
+  Fator b*      : 1.225
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_12.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #56  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  15   2   5
+   11   6   4   7
+   12   9   1   _
+   13  14  10   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLLUUURDLLURRRDLLLURDDRRULULDDDRRUUULLDDRDLLURULURDRULL
+  Custo         : 55 movimentos
+  Nos expandidos: 10157958
+  Nos gerados   : 30299785
+  Mem pico (KB) : 649292
+  Tempo         : 63703.131 ms
+  Fator b*      : 1.306
+======================================================================
+======================================================================
+Instancia #57  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5  11   6   9
+    4  13  12   _
+    8   2  15  10
+    1   7   3  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLLURDDLUURRULLDRDDLULDRRRUULURDLDRULLLDRRUULLDRUL
+  Custo         : 50 movimentos
+  Nos expandidos: 217812
+  Nos gerados   : 655822
+  Mem pico (KB) : 14655
+  Tempo         : 816.018 ms
+  Fator b*      : 1.237
+======================================================================
+======================================================================
+Instancia #58  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   _  15   8
+    4   6   1  14
+   10  11   3   9
+    7  12   2  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRDRUULDRULLDDLDRRUULDDRRUULLDLUURDDRULLDRDRRUULULL
+  Custo         : 51 movimentos
+  Nos expandidos: 136383
+  Nos gerados   : 414235
+  Mem pico (KB) : 9322
+  Tempo         : 493.810 ms
+  Fator b*      : 1.219
+======================================================================
+======================================================================
+Instancia #59  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15  14   6   7
+   10   1   _  11
+   12   8   4   9
+    2   5  13   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULDDRRDLLLURULURDLDRDRURULLDDRRULUULDDDRUUURDDDLUUURDLULL
+  Custo         : 57 movimentos
+  Nos expandidos: 5028732
+  Nos gerados   : 14789452
+  Mem pico (KB) : 322495
+  Tempo         : 19613.581 ms
+  Fator b*      : 1.276
+======================================================================
+======================================================================
+Instancia #60  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11  14  13   1
+    2   3  12   4
+   15   7   9   5
+   10   6   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LUULLURRRDLDLLUURRRDDLLLUURDRRDLLDRRULLLURRULDRDLDLUURDDRULDLURUUL
+  Custo         : 66 movimentos
+  Nos expandidos: 21905004
+  Nos gerados   : 64111952
+  Mem pico (KB) : 1406249
+  Tempo         : 61066.722 ms
+  Fator b*      : 1.261
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_13.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #61  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  13   3   2
+   11   9   5  10
+    1   7  12  14
+    8   4   _  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : URUULDLLDRDRUULULDDRULDDRURRULLDRRULDLUURDLUL
+  Custo         : 45 movimentos
+  Nos expandidos: 57599
+  Nos gerados   : 172336
+  Mem pico (KB) : 3899
+  Tempo         : 418.671 ms
+  Fator b*      : 1.229
+======================================================================
+======================================================================
+Instancia #62  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   6  12   _
+   14   2   9  13
+   11   8   3  15
+    7  10   1   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLDRDDRUULDLLURRURDLULDRDLURDDLULDRULURDRRULLDRRULDDLULUU
+  Custo         : 57 movimentos
+  Nos expandidos: 692195
+  Nos gerados   : 2056977
+  Mem pico (KB) : 45934
+  Tempo         : 7757.226 ms
+  Fator b*      : 1.229
+======================================================================
+======================================================================
+Instancia #63  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  10   9  11
+   14   1   7  15
+   13   4   _  12
+    6   2   5   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RUULLDDRDRULDLULUURRDDRULURDLDLLDRURDLULURURDDLUURDDLUUL
+  Custo         : 56 movimentos
+  Nos expandidos: 825422
+  Nos gerados   : 2419108
+  Mem pico (KB) : 53562
+  Tempo         : 10783.143 ms
+  Fator b*      : 1.238
+======================================================================
+======================================================================
+Instancia #64  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   2  14   _
+    7   8   6   3
+   11  12  13  15
+    4  10   9   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLDDRULDLURULDLURDLDRRUULDRRULULLDDRRULDDRURULDLUUL
+  Custo         : 51 movimentos
+  Nos expandidos: 1262293
+  Nos gerados   : 3835238
+  Mem pico (KB) : 85345
+  Tempo         : 5729.852 ms
+  Fator b*      : 1.278
+======================================================================
+======================================================================
+Instancia #65  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   8   3   2
+   10  12   4   6
+   11  13   5  15
+    _   1   9  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RULDRRRULLULDRUULDRRRULDRDLLDLUURRRULLDRURDLULL
+  Custo         : 47 movimentos
+  Nos expandidos: 155156
+  Nos gerados   : 466244
+  Mem pico (KB) : 10397
+  Tempo         : 597.411 ms
+  Fator b*      : 1.246
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_14.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #66  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   6  14  12
+    3   5   1  15
+    8   _  10  13
+    9   7   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : URULLDRDRRUULLLDDRRDLURRDLUURDDLUUULDDRURULDRDLDLULDRRULLURUL
+  Custo         : 61 movimentos
+  Nos expandidos: 18157331
+  Nos gerados   : 53722186
+  Mem pico (KB) : 1159690
+  Tempo         : 104598.829 ms
+  Fator b*      : 1.283
+======================================================================
+======================================================================
+Instancia #67  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   1   2   4
+    8   3   6  11
+   10  15   _   5
+   14  12  13   9
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLUURRDRDLDRUULLLDDRRURULLURRDLULDRDLLURRDLDRUUULL
+  Custo         : 50 movimentos
+  Nos expandidos: 1666073
+  Nos gerados   : 5055434
+  Mem pico (KB) : 110496
+  Tempo         : 5533.904 ms
+  Fator b*      : 1.293
+======================================================================
+======================================================================
+Instancia #68  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   3   1  13
+   12  10   5   2
+    8   _   6  11
+   14  15   4   9
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UURRDDLDLULUURRDLDRRDLLLURULDRRRULLURRDLDLURDDLUUUL
+  Custo         : 51 movimentos
+  Nos expandidos: 809928
+  Nos gerados   : 2415903
+  Mem pico (KB) : 53080
+  Tempo         : 2269.119 ms
+  Fator b*      : 1.266
+======================================================================
+======================================================================
+Instancia #69  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6   _   5  15
+    1  14   4   9
+    2  13   8  10
+   11  12   7   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LDDRDLURULURDRRULLLDRRRDDLLURURDDLUUURDDDLLLURUURDLUL
+  Custo         : 53 movimentos
+  Nos expandidos: 294382
+  Nos gerados   : 859584
+  Mem pico (KB) : 19104
+  Tempo         : 713.920 ms
+  Fator b*      : 1.229
+======================================================================
+======================================================================
+Instancia #70  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15   1   3  12
+    4   _   6   5
+    2   8  14   9
+   13  10   7  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULDDRRDRUUULDRULLDRURDDLURDLDRULLDRULULDRDLUUURDRULL
+  Custo         : 52 movimentos
+  Nos expandidos: 2793884
+  Nos gerados   : 8322699
+  Mem pico (KB) : 180563
+  Tempo         : 7937.102 ms
+  Fator b*      : 1.293
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_15.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #71  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7   _  11
+   12   1   9  10
+   15   6   2   3
+    8   4  13  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DDLLURRULDRDLDLURURRDLURULDLDDRRUUULLLDDRUUL
+  Custo         : 44 movimentos
+  Nos expandidos: 38407
+  Nos gerados   : 113220
+  Mem pico (KB) : 2529
+  Tempo         : 244.710 ms
+  Fator b*      : 1.223
+======================================================================
+======================================================================
+Instancia #72  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  15  11  10
+    4   5  14   _
+   13   7   1   2
+    9   8   3   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LULLDRRDRUULDDDRUULDLUURDRULDDDRUULDLDRRULDLLURULDRDLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 3868054
+  Nos gerados   : 11297123
+  Mem pico (KB) : 244112
+  Tempo         : 32203.606 ms
+  Fator b*      : 1.276
+======================================================================
+======================================================================
+Instancia #73  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  14  10   5
+   15   8   7   1
+    3   4   2   _
+   12   9  11  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLLURDRUURDDLULDLURURRDLDLUULDRURRDDLDRULLDRUULLU
+  Custo         : 49 movimentos
+  Nos expandidos: 69398
+  Nos gerados   : 208258
+  Mem pico (KB) : 4701
+  Tempo         : 247.460 ms
+  Fator b*      : 1.212
+======================================================================
+======================================================================
+Instancia #74  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  13   4  11
+   15   8   6   9
+    _   7   3   1
+    2  10  12   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UURRDDLLDRULUURRDDDLLUURDRRDLLLURRRUULLDDRRULULDDRDLLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 254706
+  Nos gerados   : 749448
+  Mem pico (KB) : 16721
+  Tempo         : 920.694 ms
+  Fator b*      : 1.211
+======================================================================
+======================================================================
+Instancia #75  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   4   _  10
+    6   5   1   3
+    9   2  13  15
+   12   7   8  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRDLLULURRDLLDRURDDLURRUULDLLDRRDRULDLUURRDLULLU
+  Custo         : 48 movimentos
+  Nos expandidos: 704513
+  Nos gerados   : 2137416
+  Mem pico (KB) : 47450
+  Tempo         : 3677.172 ms
+  Fator b*      : 1.283
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_16.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #76  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15  10   8   3
+    _   6   9   5
+    1  14  13  11
+    7   2  12   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : URDLDDRRULURDLLDRRUUULLDRRRDDLULLURURDDRULDLURDLLURURDLUL
+  Custo         : 57 movimentos
+  Nos expandidos: 2017788
+  Nos gerados   : 6054559
+  Mem pico (KB) : 133370
+  Tempo         : 10287.710 ms
+  Fator b*      : 1.254
+======================================================================
+======================================================================
+Instancia #77  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _  13   2   4
+   12  14   6   9
+   15   1  10   3
+   11   5   8   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRRDDLDLLUUURRRDLDDLLURURDRDLLUULDRUULDRRULDRRDDLLUUUL
+  Custo         : 54 movimentos
+  Nos expandidos: 662285
+  Nos gerados   : 1979025
+  Mem pico (KB) : 43804
+  Tempo         : 2450.449 ms
+  Fator b*      : 1.244
+======================================================================
+======================================================================
+Instancia #78  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14  13   6
+    4  15   8   9
+    5  12  10   _
+    2   7   1  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LDLUUULDDDRULURDRUULDDRURULLDLDRRDLUURRDLLURRDDLUULLU
+  Custo         : 53 movimentos
+  Nos expandidos: 164985
+  Nos gerados   : 489135
+  Mem pico (KB) : 10998
+  Tempo         : 553.255 ms
+  Fator b*      : 1.214
+======================================================================
+======================================================================
+Instancia #79  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _   1   9   7
+   11  13   5   3
+   14  12   4   2
+    8   6  10  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRDDDLULDRUULDRURDLLURRRDLDLUUURDRULDDLUUL
+  Custo         : 42 movimentos
+  Nos expandidos: 21254
+  Nos gerados   : 64548
+  Mem pico (KB) : 1480
+  Tempo         : 69.179 ms
+  Fator b*      : 1.217
+======================================================================
+======================================================================
+Instancia #80  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   _  15   8
+   13  12   3   5
+   10   1   4   6
+   14   9   7   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DDLUURDRURDDLULLURRRDDDLULUURDRDDLULDLUURRRULDRDLDLLUURUL
+  Custo         : 57 movimentos
+  Nos expandidos: 2357840
+  Nos gerados   : 7043018
+  Mem pico (KB) : 155618
+  Tempo         : 10681.092 ms
+  Fator b*      : 1.258
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_17.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #81  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   _   9  12
+   11   6   3   5
+   15   8   1  10
+    4  14   2   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRDLDDLULUURRDDLLDRRURDLULUURRDDLLULURRDDDLUULDDRUUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 102923
+  Nos gerados   : 304450
+  Mem pico (KB) : 6825
+  Tempo         : 773.804 ms
+  Fator b*      : 1.202
+======================================================================
+======================================================================
+Instancia #82  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  10   2   1
+   13   9   8  11
+    7   3   6  12
+   15   5   4   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UULDLDRRULLLDRRUURDLLLDRUULDRURULLDRURRDDLDLUUURDDLURRDDLULLUU
+  Custo         : 62 movimentos
+  Nos expandidos: 15091393
+  Nos gerados   : 44029955
+  Mem pico (KB) : 954317
+  Tempo         : 97952.725 ms
+  Fator b*      : 1.274
+======================================================================
+======================================================================
+Instancia #83  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   3   9   1
+    4   5  10   2
+    6  11  15   _
+   14   7  13   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LLDRRULUULDDDRUUURDLLLURDDLUURRRDLDLDLURURDDLUULU
+  Custo         : 49 movimentos
+  Nos expandidos: 100011
+  Nos gerados   : 291932
+  Mem pico (KB) : 6453
+  Tempo         : 319.328 ms
+  Fator b*      : 1.222
+======================================================================
+======================================================================
+Instancia #84  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15   8  10   7
+    _  12  14   1
+    5   9   6   3
+   13  11   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRULURDLDRURRDLDLUURULDRDRDLLUURRDDLLLUUURRDRULDDLLURUL
+  Custo         : 55 movimentos
+  Nos expandidos: 2456829
+  Nos gerados   : 7273894
+  Mem pico (KB) : 159681
+  Tempo         : 7754.671 ms
+  Fator b*      : 1.270
+======================================================================
+======================================================================
+Instancia #85  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   7  13  10
+    1   2   9   6
+   12   8  14   5
+    3   _  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : LURDRUUULDDRULLDRRRDLLURDRUUULDRDLURULLDDLUU
+  Custo         : 44 movimentos
+  Nos expandidos: 58969
+  Nos gerados   : 179542
+  Mem pico (KB) : 4060
+  Tempo         : 125.981 ms
+  Fator b*      : 1.236
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_18.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #86  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6   _   5  10
+   11  12   9   2
+    1   7   4   3
+   14   8  13  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRDLDLULDDRUUULDRRRDLLLURRURDDLLUULDDDRRUULLU
+  Custo         : 45 movimentos
+  Nos expandidos: 24799
+  Nos gerados   : 74883
+  Mem pico (KB) : 1702
+  Tempo         : 159.981 ms
+  Fator b*      : 1.204
+======================================================================
+======================================================================
+Instancia #87  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   5  11  10
+   13   _   2   1
+    8   6  14  12
+    4   7   3  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRULDLDRDLUUURDDLLUURRDDRUULLDDRDLULDRUULDRURDRULLUL
+  Custo         : 52 movimentos
+  Nos expandidos: 871451
+  Nos gerados   : 2571952
+  Mem pico (KB) : 56581
+  Tempo         : 10295.774 ms
+  Fator b*      : 1.262
+======================================================================
+======================================================================
+Instancia #88  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15   2  12  11
+   14  13   9   5
+    1   3   8   7
+    _  10   6   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UUURRDDLURDDRULDLULDRUULDRUURDDLUULDDRURRDDLURDLLLUURRRULDDRULULL
+  Custo         : 65 movimentos
+  Nos expandidos: 38054331
+  Nos gerados   : 110574666
+  Mem pico (KB) : 2379223
+  Tempo         : 150694.173 ms
+  Fator b*      : 1.278
+======================================================================
+======================================================================
+Instancia #89  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   1   7   4
+   10  13   3   8
+    9  14   _  15
+    6   5   2  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRULLDRUURDLLULURDLDDRUURDLLURURRDDLLURULDRURDLDLLURUL
+  Custo         : 54 movimentos
+  Nos expandidos: 762324
+  Nos gerados   : 2293478
+  Mem pico (KB) : 50773
+  Tempo         : 1897.584 ms
+  Fator b*      : 1.247
+======================================================================
+======================================================================
+Instancia #90  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   4   7   1
+   11  12  14  15
+   10  13   8   6
+    2   _   9   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UULDRRDLLURRURDLULLDRDRURDLUURDLLURURDLDLLUURRDLLU
+  Custo         : 50 movimentos
+  Nos expandidos: 95647
+  Nos gerados   : 281651
+  Mem pico (KB) : 6297
+  Tempo         : 166.836 ms
+  Fator b*      : 1.215
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_19.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #91  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   7   5   2
+   14  15  12  10
+   11   3   6   1
+    8  13   _   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULURRDLLLURRRDLLLDRRRULLDRULUURDLURRDLDLLUURDDDLUURDLURUL
+  Custo         : 57 movimentos
+  Nos expandidos: 4003291
+  Nos gerados   : 11798998
+  Mem pico (KB) : 258095
+  Tempo         : 30446.659 ms
+  Fator b*      : 1.271
+======================================================================
+======================================================================
+Instancia #92  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3   2   7   9
+    _  15  12   4
+    6  11   5  14
+    8  13  10   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DDRRRULLUULDRRRULLLDRRRDLLLURRRDLDLLURURDDRUUULLLDRRULDLU
+  Custo         : 57 movimentos
+  Nos expandidos: 5626883
+  Nos gerados   : 16495363
+  Mem pico (KB) : 358976
+  Tempo         : 25270.756 ms
+  Fator b*      : 1.279
+======================================================================
+======================================================================
+Instancia #93  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   9  14   6
+   12   8   1   2
+    3   4   _   7
+    5  10  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UULDLDRURDDLUUULDDDRUUULDDRURULDRRULDRDLDLUULU
+  Custo         : 46 movimentos
+  Nos expandidos: 90715
+  Nos gerados   : 277411
+  Mem pico (KB) : 6331
+  Tempo         : 313.439 ms
+  Fator b*      : 1.236
+======================================================================
+======================================================================
+Instancia #94  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7  11   8
+    _  14   9  13
+   10  12   3  15
+    6   1   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DDRRRUUULDDDLUUURDDRUULDLLDDRURDLURRULLLDRRULULDDRUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 74940
+  Nos gerados   : 226063
+  Mem pico (KB) : 5158
+  Tempo         : 212.213 ms
+  Fator b*      : 1.194
+======================================================================
+======================================================================
+Instancia #95  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   3   6  13
+    7  15   9   _
+   10   5   8  11
+    2  12   1  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : ULDLDLDRUULDRRURDLUULDLDRRDLURUULDDRDRUUULDRULLDLU
+  Custo         : 50 movimentos
+  Nos expandidos: 164775
+  Nos gerados   : 493774
+  Mem pico (KB) : 11126
+  Tempo         : 547.400 ms
+  Fator b*      : 1.230
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_20.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: linear  |  Timeout: 0 ms
+======================================================================
+Instancia #96  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   7  15  14
+    2   6   4   9
+   12  11  13   3
+    _   8   5  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RRUUULDDDLURRULLDRDRUURDLUURDLULDLDRRURDDLURULULL
+  Custo         : 49 movimentos
+  Nos expandidos: 136322
+  Nos gerados   : 405889
+  Mem pico (KB) : 9134
+  Tempo         : 1059.970 ms
+  Fator b*      : 1.230
+======================================================================
+======================================================================
+Instancia #97  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9  14   5   7
+    8  15   1   2
+   10   4  13   6
+   12   _  11   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : UUURRDDDLULDRULURDLLURRRDDLUUULLDRURRDLDLUUL
+  Custo         : 44 movimentos
+  Nos expandidos: 34783
+  Nos gerados   : 104128
+  Mem pico (KB) : 2365
+  Tempo         : 260.656 ms
+  Fator b*      : 1.220
+======================================================================
+======================================================================
+Instancia #98  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _  11   3  12
+    5   2   1   9
+    8  10  14  15
+    7   4  13   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : RDRRULLLDRURDLDDLURDRULDRRUULDRULULLDDRRDLUURDLLDRUUUL
+  Custo         : 54 movimentos
+  Nos expandidos: 2600305
+  Nos gerados   : 7798188
+  Mem pico (KB) : 170466
+  Tempo         : 20544.862 ms
+  Fator b*      : 1.278
+======================================================================
+======================================================================
+Instancia #99  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  15   4   _
+   10   9   2   5
+   12  11  13   6
+    1   3  14   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DLULDRURDDDLULDLUURDDRURULLULDRDRRULULDDLURRURDLDDRULLLUU
+  Custo         : 57 movimentos
+  Nos expandidos: 1525117
+  Nos gerados   : 4593081
+  Mem pico (KB) : 102308
+  Tempo         : 11519.897 ms
+  Fator b*      : 1.248
+======================================================================
+======================================================================
+Instancia #100  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   4   _   8
+    6  10   5  13
+   12   7  14   3
+    1   2   9  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Linear Conflict
+  Algoritmo     : A* + LinearConflict
+  Solucao       : DRDLUURDLLULDRURDLDDRURULLULDRDDLURDRURULULDDRUULDDLUU
+  Custo         : 54 movimentos
+  Nos expandidos: 1296502
+  Nos gerados   : 3935794
+  Mem pico (KB) : 87763
+  Tempo         : 8475.821 ms
+  Fator b*      : 1.260
+======================================================================

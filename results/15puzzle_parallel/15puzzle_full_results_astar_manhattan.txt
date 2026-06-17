@@ -1,0 +1,1818 @@
+﻿Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_01.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #1  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  13  15   7
+   11  12   9   5
+    6   _   2   1
+    4   8  10   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : ULDDRUUULDDDRUURRDLDLUURULLDRDRUURDDDLUUURDDDLULUURRDLLLU
+  Custo         : 57 movimentos
+  Nos expandidos: 13892928
+  Nos gerados   : 41272140
+  Mem pico (KB) : 895061
+  Tempo         : 2348484.404 ms
+  Fator b*      : 1.301
+======================================================================
+======================================================================
+Instancia #2  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   5   4  10
+    9  12   8  14
+    2   3   7   1
+    _  15  11   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : UURRDLLUURRDDRUULDDRDLLLURDLUURDLDRULUURDRRDDLUURULLDLU
+  Custo         : 55 movimentos
+  Nos expandidos: 4450981
+  Nos gerados   : 13262843
+  Mem pico (KB) : 289914
+  Tempo         : 8782.385 ms
+  Fator b*      : 1.285
+======================================================================
+======================================================================
+Instancia #3  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   7   8   2
+   13  11  10   4
+    9  12   5   _
+    3   6   1  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLDLURDRULURRDLLURRDLLDRUUULDDLUURDRURDLDLLURRDLLDRURDLULUU
+  Custo         : 59 movimentos
+  Nos expandidos: 30004608
+  Nos gerados   : 89302239
+  Mem pico (KB) : 1934001
+  Tempo         : 82233.231 ms
+  Fator b*      : 1.306
+======================================================================
+======================================================================
+Instancia #4  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5  12  10   7
+   15  11  14   _
+    8   2   1  13
+    3   4   9   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLURDDLULDRURDLDLUURRULDDDRURDLUURDLUULLDRDDRUULURDRULLL
+  Custo         : 56 movimentos
+  Nos expandidos: 5253695
+  Nos gerados   : 15587672
+  Mem pico (KB) : 341080
+  Tempo         : 11192.396 ms
+  Fator b*      : 1.283
+======================================================================
+======================================================================
+Instancia #5  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   7  14  13
+   10   3   9  12
+   11   5   6  15
+    1   2   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : UUULLDDLURDRRUULDLDDRURULULDDLDRRURUULLDDLDRRUULDRUULDLU
+  Custo         : 56 movimentos
+  Nos expandidos: 2019804
+  Nos gerados   : 5956936
+  Mem pico (KB) : 131677
+  Tempo         : 3498.655 ms
+  Fator b*      : 1.260
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_02.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #6  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   7   1   9
+   12   3   6  15
+    8  11   2   5
+   10   _   4  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRUULLURRDLDLLUURRDLDDRRULDLLUURDLURURRDLDLDRULURULL
+  Custo         : 52 movimentos
+  Nos expandidos: 968932
+  Nos gerados   : 2904626
+  Mem pico (KB) : 64253
+  Tempo         : 2995.435 ms
+  Fator b*      : 1.265
+======================================================================
+======================================================================
+Instancia #7  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    2  11  15   5
+   13   4   6   7
+   12   8  10   1
+    9   3  14   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLLUURDRRUULDRULLLDRRDDLULURRDDLURRULURDLDDRUULULDLU
+  Custo         : 52 movimentos
+  Nos expandidos: 7361934
+  Nos gerados   : 22076126
+  Mem pico (KB) : 473912
+  Tempo         : 974036.140 ms
+  Fator b*      : 1.319
+======================================================================
+======================================================================
+Instancia #8  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  11  15   3
+    8   _   4   2
+    6  13   9   5
+   14   1  10   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RULDLDRRUULDDDRUURDDLLLUUURRDLDLUURDRRDLLURDDLLUUU
+  Custo         : 50 movimentos
+  Nos expandidos: 2643531
+  Nos gerados   : 7953233
+  Mem pico (KB) : 174370
+  Tempo         : 5747.560 ms
+  Fator b*      : 1.306
+======================================================================
+======================================================================
+Instancia #9  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14   9  11
+    5   4   8   2
+   13  12   6   7
+   10   1  15   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : ULLDLUURDRULULDDRURULDRRULDRDDLLURURDLDLLURULU
+  Custo         : 46 movimentos
+  Nos expandidos: 327478
+  Nos gerados   : 993488
+  Mem pico (KB) : 22232
+  Tempo         : 663.186 ms
+  Fator b*      : 1.275
+======================================================================
+======================================================================
+Instancia #10  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  11   8   9
+    _  15   7  10
+    4   3   6  14
+    5  12   2   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DDRRRULDRUULULDRURDLDLUULDDRUURDDLDRULUURDDRDLLURRUULDDLULU
+  Custo         : 59 movimentos
+  Nos expandidos: 17804829
+  Nos gerados   : 53135848
+  Mem pico (KB) : 1157521
+  Tempo         : 46032.694 ms
+  Fator b*      : 1.294
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_03.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #11  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   9  13  14
+    6   3   7  12
+   10   8   4   _
+   15   2  11   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DLLLURRRULLDRDLLURULURRDDRUULDRDDLUULULDDRDRULUULDDDRUUUL
+  Custo         : 57 movimentos
+  Nos expandidos: 3542414
+  Nos gerados   : 10451317
+  Mem pico (KB) : 229173
+  Tempo         : 10838.909 ms
+  Fator b*      : 1.268
+======================================================================
+======================================================================
+Instancia #12  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   1   9   6
+    4   8  12   5
+    7   2   3   _
+   10  11  13  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLLURRDLULDRDLUUURRDRDLLULDRUURRDDLLDRULURULL
+  Custo         : 45 movimentos
+  Nos expandidos: 32500
+  Nos gerados   : 97826
+  Mem pico (KB) : 2230
+  Tempo         : 63.371 ms
+  Fator b*      : 1.212
+======================================================================
+======================================================================
+Instancia #13  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3   6   5   2
+   10   _  15  14
+    1   4  13  12
+    9   8  11   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LDRRRDLULDRUUULLDDRURRULLLDDDRRUURULDRDDLULLUU
+  Custo         : 46 movimentos
+  Nos expandidos: 809081
+  Nos gerados   : 2430319
+  Mem pico (KB) : 53413
+  Tempo         : 2279.545 ms
+  Fator b*      : 1.302
+======================================================================
+======================================================================
+Instancia #14  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   6   8   1
+   11   5  14  10
+    3   4   9  13
+   15   2   _  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RUULULDDLDRRULLUURDRDRULDLLDRRRULLULDRDRRULULLURRRDLLURDLLU
+  Custo         : 59 movimentos
+  Nos expandidos: 26088034
+  Nos gerados   : 77256081
+  Mem pico (KB) : 1662093
+  Tempo         : 958190.121 ms
+  Fator b*      : 1.303
+======================================================================
+======================================================================
+Instancia #15  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  11   4  12
+    1   8   9  15
+    6   5  14   2
+    7   3  10   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLLURRDLUURDRULDDLUUURDLLURRRDLULDRDLULDDRULDRRRUULDLURDDLUULU
+  Custo         : 62 movimentos
+  Nos expandidos: 25792667
+  Nos gerados   : 75314339
+  Mem pico (KB) : 1623980
+  Tempo         : 61100.111 ms
+  Fator b*      : 1.285
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_05.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #21  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   8  14   6
+   11   4   7   _
+    5   1  10  15
+    3  13   9   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DDLURULDLLDRULUURDRDLLUURDRDLDRRUULURDDLUULDDDRULDLUUU
+  Custo         : 54 movimentos
+  Nos expandidos: 5639459
+  Nos gerados   : 16718869
+  Mem pico (KB) : 359951
+  Tempo         : 22244.932 ms
+  Fator b*      : 1.298
+======================================================================
+======================================================================
+Instancia #22  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   3   9   1
+   15   8   4   5
+   11   7  10  13
+    _   2  12   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRULLDRUUURDLLURRRDLLLDRULURRRDLDRDLLURRULLLURRDDDRULDLUUUL
+  Custo         : 59 movimentos
+  Nos expandidos: 13338568
+  Nos gerados   : 39794434
+  Mem pico (KB) : 864090
+  Tempo         : 173792.650 ms
+  Fator b*      : 1.287
+======================================================================
+======================================================================
+Instancia #23  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   9   3  11
+    _  13   2  14
+    5   6   4   7
+    8  15   1  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : URDDRDLURRUULDLLDRURDDRULLDRRUULLULDDRUULDDDRUUUL
+  Custo         : 49 movimentos
+  Nos expandidos: 1401266
+  Nos gerados   : 4194108
+  Mem pico (KB) : 92225
+  Tempo         : 3349.193 ms
+  Fator b*      : 1.295
+======================================================================
+======================================================================
+Instancia #24  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   3  14  13
+    4   1  10   8
+    5  12   9  11
+    2  15   6   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLURUULLDDDRULURDRURULLDRRDDLULULDRDRUUULDDRRULDDLUULU
+  Custo         : 54 movimentos
+  Nos expandidos: 4690194
+  Nos gerados   : 14018260
+  Mem pico (KB) : 304161
+  Tempo         : 11753.742 ms
+  Fator b*      : 1.293
+======================================================================
+======================================================================
+Instancia #25  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   4   2   7
+    1   _  10  15
+    6   9  14   8
+    3  13   5  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LURDLDDRRRUULLDDRRUULLLDRDRUULLDRDLURRRULLLURRDRULLL
+  Custo         : 52 movimentos
+  Nos expandidos: 6227137
+  Nos gerados   : 18552492
+  Mem pico (KB) : 398424
+  Tempo         : 13697.762 ms
+  Fator b*      : 1.314
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_06.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #26  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7   3  12
+   15  13  14   8
+    _  10   9   6
+    1   4   2  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RULDDRUULDDRURDLURURDDLUULDRUURDLULDRURDLULLDDRUULDDRDLUUU
+  Custo         : 58 movimentos
+  Nos expandidos: 20161200
+  Nos gerados   : 59418102
+  Mem pico (KB) : 1281353
+  Tempo         : 2367574.566 ms
+  Fator b*      : 1.303
+======================================================================
+======================================================================
+Instancia #27  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   1   8  15
+    2   6   _   3
+    9  12  10  13
+    4   7   5  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLURRRDLULDRDDLUULDDRUURDRDLLURRDLLUURULDRRDLLULDRUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 11277935
+  Nos gerados   : 33961470
+  Mem pico (KB) : 732176
+  Tempo         : 28729.461 ms
+  Fator b*      : 1.323
+======================================================================
+======================================================================
+Instancia #28  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13  14   6  12
+    4   5   1   _
+    9   3  10   2
+   15  11   8   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LDLUURRDDLDLLURUURRDDDLLURULULDDRUURRDDDLLUULDDRULUU
+  Custo         : 52 movimentos
+  Nos expandidos: 909445
+  Nos gerados   : 2665652
+  Mem pico (KB) : 58311
+  Tempo         : 1953.020 ms
+  Fator b*      : 1.263
+======================================================================
+======================================================================
+Instancia #29  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   8   _   2
+   15   1   4  14
+    3  10   7   5
+   11  13   6  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DDRULLDLUURRDDLLURRDDRUULDLDLUUURRRDDLLDRULLDRRRULLLUU
+  Custo         : 54 movimentos
+  Nos expandidos: 3917553
+  Nos gerados   : 11621861
+  Mem pico (KB) : 252598
+  Tempo         : 9132.447 ms
+  Fator b*      : 1.288
+======================================================================
+======================================================================
+Instancia #30  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  15   2   6
+    1  14   4   8
+    5   3   7   _
+   10  13   9  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLUULDDDRUURDLDRULLURURDRULLLDRRRDDLULLURDDLUUU
+  Custo         : 47 movimentos
+  Nos expandidos: 215203
+  Nos gerados   : 642958
+  Mem pico (KB) : 14359
+  Tempo         : 362.550 ms
+  Fator b*      : 1.255
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_07.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #31  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   8  15  13
+    1   _   5   4
+    6   3   2  11
+    9   7  14  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LURDDLUURDRRULLDRDRUULDDRDLULDLUURDRRULLDDRRUULLUL
+  Custo         : 50 movimentos
+  Nos expandidos: 192596
+  Nos gerados   : 567347
+  Mem pico (KB) : 12624
+  Tempo         : 666.422 ms
+  Fator b*      : 1.234
+======================================================================
+======================================================================
+Instancia #32  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  10   9   4
+   13   6   5   8
+    2  12   7   _
+    1   3  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LDLUULURDRRDLLLURRDLLDRUUULDDRUURRDLDDLUUURDDLUULDRURDRULLL
+  Custo         : 59 movimentos
+  Nos expandidos: 17025058
+  Nos gerados   : 50279860
+  Mem pico (KB) : 1093014
+  Tempo         : 2365239.309 ms
+  Fator b*      : 1.293
+======================================================================
+======================================================================
+Instancia #33  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   3   5  15
+   11   6  13   9
+    _  10   2  12
+    4   1   7   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRDRUUULLDDDRRUUULLDDLDRRRULUULDLURRDLLDDRRUURDLLURDLDRUUULL
+  Custo         : 60 movimentos
+  Nos expandidos: 18535833
+  Nos gerados   : 54508135
+  Mem pico (KB) : 1179723
+  Tempo         : 50714.647 ms
+  Fator b*      : 1.289
+======================================================================
+======================================================================
+Instancia #34  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  11   7   8
+   13   2   5   4
+    1  10   3   9
+   14   _  12  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : ULURRRULLLDRRDDLLURRRUULDRULLLDDRRRULULLDRDRDLLURUUL
+  Custo         : 52 movimentos
+  Nos expandidos: 2063093
+  Nos gerados   : 6184151
+  Mem pico (KB) : 136430
+  Tempo         : 4597.242 ms
+  Fator b*      : 1.285
+======================================================================
+======================================================================
+Instancia #35  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   6  12  14
+    3   2  15   8
+    4   5  13   9
+    _   7  11  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRUUULDDDRUURULLDDRULLDRRRULDRDLLLURDRUULDRRULLURRDLULL
+  Custo         : 55 movimentos
+  Nos expandidos: 4626664
+  Nos gerados   : 13638412
+  Mem pico (KB) : 298319
+  Tempo         : 9770.100 ms
+  Fator b*      : 1.286
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_08.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #36  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   6   _   4
+    7   3  15   1
+   13   9   8  11
+    2  14   5  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RDLLLDRRRULLURRDLDDLLUUURDDDLUURDRULURDLDDRRULDLLUUU
+  Custo         : 52 movimentos
+  Nos expandidos: 2310000
+  Nos gerados   : 6860157
+  Mem pico (KB) : 149660
+  Tempo         : 6578.419 ms
+  Fator b*      : 1.288
+======================================================================
+======================================================================
+Instancia #37  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8   1   7  12
+   11   _  10   5
+    9  15   6  13
+   14   2   3   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRULDRDLLURRDLDLUULDRURDDRULDLLUUURRDDLURRDLDLULURRRULDLUL
+  Custo         : 58 movimentos
+  Nos expandidos: 20890063
+  Nos gerados   : 61911748
+  Mem pico (KB) : 1335179
+  Tempo         : 1382779.434 ms
+  Fator b*      : 1.304
+======================================================================
+======================================================================
+Instancia #38  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  15   8   2
+   13   6   3  12
+   11   _   4  10
+    9   5   1  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RDRUULLDLURRDLUURDLULDRURRDLDRULLDDRRUULLDRDLULDRULUU
+  Custo         : 53 movimentos
+  Nos expandidos: 829616
+  Nos gerados   : 2428739
+  Mem pico (KB) : 53611
+  Tempo         : 1726.884 ms
+  Fator b*      : 1.255
+======================================================================
+======================================================================
+Instancia #39  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   _   4  10
+    1  14  15   3
+   12   6   5   7
+   11  13   8   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRDLLLURDDRDLLURRURDLULLDRDRURDLULURURDDLURULDLLU
+  Custo         : 49 movimentos
+  Nos expandidos: 1117872
+  Nos gerados   : 3352760
+  Mem pico (KB) : 73285
+  Tempo         : 2267.402 ms
+  Fator b*      : 1.289
+======================================================================
+======================================================================
+Instancia #40  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   5   1  14
+    4  12  10   _
+    2   7  13   3
+    9  15   6   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DLLUULDDRUURDLLURRRDLDDLLURRRDLURULULDDRUULLDDRDRUULLU
+  Custo         : 54 movimentos
+  Nos expandidos: 6540690
+  Nos gerados   : 19472686
+  Mem pico (KB) : 421325
+  Tempo         : 13698.583 ms
+  Fator b*      : 1.302
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_09.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #41  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  13  10   9
+   11   3  15   6
+    _   1   2  14
+   12   5   4   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRULDDRURULLLDRUURRDDDLULDLURUULDDDRUUURDRDLLUULDDRULU
+  Custo         : 54 movimentos
+  Nos expandidos: 5727387
+  Nos gerados   : 17227737
+  Mem pico (KB) : 376829
+  Tempo         : 34377.544 ms
+  Fator b*      : 1.298
+======================================================================
+======================================================================
+Instancia #42  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   5   7   2
+    9  14  12  13
+    _   3   6  11
+    8   1  15  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRURDDLUULDLURDDRUULDLDRRURULULDLURRRDLLUL
+  Custo         : 42 movimentos
+  Nos expandidos: 48450
+  Nos gerados   : 144523
+  Mem pico (KB) : 3247
+  Tempo         : 135.610 ms
+  Fator b*      : 1.244
+======================================================================
+======================================================================
+Instancia #43  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11  15  14  13
+    1   9  10   4
+    3   6   2  12
+    7   5   8   _
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : UUULLLDDDRRURUULLDLDRRULLDRRDRUUULDDLDRRUUULDLLDDRRRUULLULDDRULU
+  Custo         : 64 movimentos
+  Nos expandidos: 7332472
+  Nos gerados   : 21184565
+  Mem pico (KB) : 462746
+  Tempo         : 81857.279 ms
+  Fator b*      : 1.248
+======================================================================
+======================================================================
+Instancia #44  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12   9   _   6
+    8   3   5  14
+    2   4  11   7
+   10   1  15  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DLLURDDLUURDDDLUUURRDRULLDDRUULDRRDLDRULLDRRULLLUU
+  Custo         : 50 movimentos
+  Nos expandidos: 2729519
+  Nos gerados   : 8184127
+  Mem pico (KB) : 177914
+  Tempo         : 7273.423 ms
+  Fator b*      : 1.307
+======================================================================
+======================================================================
+Instancia #45  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14   9   7
+   12  15   _   4
+    1   8   5   6
+   11  10   2  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLDRUULDDRDLURRURDLDLUURDDRULLDRULLURRULDRDLURRULLL
+  Custo         : 51 movimentos
+  Nos expandidos: 538580
+  Nos gerados   : 1592322
+  Mem pico (KB) : 35486
+  Tempo         : 1086.754 ms
+  Fator b*      : 1.256
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_10.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #46  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8   4   6   1
+   14  12   2  15
+   13  10   9   5
+    3   7   _  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : URULDLDLUURDLUURDRDDLURDRULDLLUURURRDDLULURRDLLLU
+  Custo         : 49 movimentos
+  Nos expandidos: 1418494
+  Nos gerados   : 4270671
+  Mem pico (KB) : 94450
+  Tempo         : 11357.635 ms
+  Fator b*      : 1.296
+======================================================================
+======================================================================
+Instancia #47  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  10   1  14
+   15   8   3   5
+   13   _   2   7
+    4   9  11  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : UURDRULDDLULURRDLDRURDLDRULULDDRULLDRUULDRRULUL
+  Custo         : 47 movimentos
+  Nos expandidos: 179762
+  Nos gerados   : 538008
+  Mem pico (KB) : 12007
+  Tempo         : 415.797 ms
+  Fator b*      : 1.250
+======================================================================
+======================================================================
+Instancia #48  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  11   4   6
+    7   3  10   9
+    2  12  15  13
+    _   1   5  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RULDRRRULDRUULLDDRURULLURDLLURRRDLLDLURDRRULULDLU
+  Custo         : 49 movimentos
+  Nos expandidos: 119505
+  Nos gerados   : 359703
+  Mem pico (KB) : 8170
+  Tempo         : 265.006 ms
+  Fator b*      : 1.226
+======================================================================
+======================================================================
+Instancia #49  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   _   2   4
+    5   1   6  12
+   11  13   9   7
+   15   3  14   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_11.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #51  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   2   8   4
+   15   _   1  14
+   11  13   3   6
+    9   7   5  12
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LURRDDRULDDRULLDRULUURRDDLLLURURDRDLLLDRRRULLLURULDRRULL
+  Custo         : 56 movimentos
+  Nos expandidos: 3031992
+  Nos gerados   : 8974336
+  Mem pico (KB) : 197709
+  Tempo         : 27272.429 ms
+  Fator b*      : 1.270
+======================================================================
+======================================================================
+Instancia #52  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   10   8   _  12
+    3   7   6   2
+    1  14   4  11
+   15  13   9   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RDLLLDRRDRUULURDDLULULDRDDLURRDLLURRRDLLLUURURDLDRURULLL
+  Custo         : 56 movimentos
+  Nos expandidos: 11642142
+  Nos gerados   : 34772770
+  Mem pico (KB) : 744228
+  Tempo         : 102410.053 ms
+  Fator b*      : 1.303
+======================================================================
+======================================================================
+Instancia #53  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   9  12  13
+   15   4   8  10
+    _   2   1   7
+    3  11   5   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DRULUURDDDLUUURDDRUULDDRURULLDDRDLLURRRDLLLUURRRDLULDRURDDLLULUU
+  Custo         : 64 movimentos
+  Nos expandidos: 38586916
+  Nos gerados   : 113284605
+  Mem pico (KB) : 2445486
+  Tempo         : 151253.447 ms
+  Fator b*      : 1.283
+======================================================================
+======================================================================
+Instancia #54  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  11   _   8
+   10   2  13  15
+    5   4   7   3
+    6   9  14   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DRDLULURRDDLLUURDDLLDRRRULDLULURRDLLUURDRDLDLUUURDDDLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 7216252
+  Nos gerados   : 21513618
+  Mem pico (KB) : 467977
+  Tempo         : 21578.705 ms
+  Fator b*      : 1.291
+======================================================================
+======================================================================
+Instancia #55  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   8  14   3
+    9   1   _   7
+   15   5   4  10
+   12   2   6  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DLDRULLUURDRULDRDDLUULURRDDDLUURDRDLLULUU
+  Custo         : 41 movimentos
+  Nos expandidos: 146255
+  Nos gerados   : 441838
+  Mem pico (KB) : 9909
+  Tempo         : 268.815 ms
+  Fator b*      : 1.289
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_13.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #61  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  13   3   2
+   11   9   5  10
+    1   7  12  14
+    8   4   _  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : URUULDLLDRDRUULULDDRULDDRURRULLDRRULDLUURDLUL
+  Custo         : 45 movimentos
+  Nos expandidos: 510417
+  Nos gerados   : 1540695
+  Mem pico (KB) : 34147
+  Tempo         : 3223.769 ms
+  Fator b*      : 1.296
+======================================================================
+======================================================================
+Instancia #62  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   6  12   _
+   14   2   9  13
+   11   8   3  15
+    7  10   1   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LLDRDDRUULDLLURRURDLULDRDLURDDLULDRULURDRRULLDRRULDDLULUU
+  Custo         : 57 movimentos
+  Nos expandidos: 1828416
+  Nos gerados   : 5427287
+  Mem pico (KB) : 120438
+  Tempo         : 16827.253 ms
+  Fator b*      : 1.252
+======================================================================
+======================================================================
+Instancia #63  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    8  10   9  11
+   14   1   7  15
+   13   4   _  12
+    6   2   5   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RUULLDDRDRULDLULUURRDDRULURDLDLLDRURDLULURURDDLUURDDLUUL
+  Custo         : 56 movimentos
+  Nos expandidos: 21861823
+  Nos gerados   : 66073816
+  Mem pico (KB) : 1420827
+  Tempo         : 216001.864 ms
+  Fator b*      : 1.318
+======================================================================
+======================================================================
+Instancia #64  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   2  14   _
+    7   8   6   3
+   11  12  13  15
+    4  10   9   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DLDDRULDLULURDRULDLURDLDRRURULULLDDRRULDDRURULDLUUL
+  Custo         : 51 movimentos
+  Nos expandidos: 5622350
+  Nos gerados   : 16893624
+  Mem pico (KB) : 365964
+  Tempo         : 13066.587 ms
+  Fator b*      : 1.319
+======================================================================
+======================================================================
+Instancia #65  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7   8   3   2
+   10  12   4   6
+   11  13   5  15
+    _   1   9  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RULDRRRULLULDRUULDRRRULDRDLLDLUURRRULLDRURDLULL
+  Custo         : 47 movimentos
+  Nos expandidos: 919891
+  Nos gerados   : 2761241
+  Mem pico (KB) : 60481
+  Tempo         : 2178.097 ms
+  Fator b*      : 1.298
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_14.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #66  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   6  14  12
+    3   5   1  15
+    8   _  10  13
+    9   7   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_15.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #71  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7   _  11
+   12   1   9  10
+   15   6   2   3
+    8   4  13  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DDLLURRULDRDLDLURURRDLURULDLDDRRUUULLLDDRUUL
+  Custo         : 44 movimentos
+  Nos expandidos: 561102
+  Nos gerados   : 1691741
+  Mem pico (KB) : 37221
+  Tempo         : 3843.931 ms
+  Fator b*      : 1.307
+======================================================================
+======================================================================
+Instancia #72  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   12  15  11  10
+    4   5  14   _
+   13   7   1   2
+    9   8   3   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LULLDRRDRUULDDDRUULDLUURDRULDDDRUULDLDRRULDLLURULDRDLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 34437019
+  Nos gerados   : 102496829
+  Mem pico (KB) : 2144766
+  Tempo         : 2152764.119 ms
+  Fator b*      : 1.330
+======================================================================
+======================================================================
+Instancia #73  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    6  14  10   5
+   15   8   7   1
+    3   4   2   _
+   12   9  11  13
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LUURDDLLLURDRULDLURURRDLDLUULDRURRDDLDRULLDRUULLU
+  Custo         : 49 movimentos
+  Nos expandidos: 186895
+  Nos gerados   : 561161
+  Mem pico (KB) : 12591
+  Tempo         : 299.562 ms
+  Fator b*      : 1.239
+======================================================================
+======================================================================
+Instancia #74  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14  13   4  11
+   15   8   6   9
+    _   7   3   1
+    2  10  12   5
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : UURRDDLLDRULUURRDDDLLUURDRRDLLLURRRUULLDDRRULULDDRDLLUUU
+  Custo         : 56 movimentos
+  Nos expandidos: 1373896
+  Nos gerados   : 4087431
+  Mem pico (KB) : 91090
+  Tempo         : 2443.599 ms
+  Fator b*      : 1.251
+======================================================================
+======================================================================
+Instancia #75  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   14   4   _  10
+    6   5   1   3
+    9   2  13  15
+   12   7   8  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DRDLLULURRDLLDRURDDLURRUULDLLDRRDRULDLUURRDLULLU
+  Custo         : 48 movimentos
+  Nos expandidos: 3440410
+  Nos gerados   : 10444972
+  Mem pico (KB) : 226650
+  Tempo         : 6892.562 ms
+  Fator b*      : 1.329
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_16.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #76  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   15  10   8   3
+    _   6   9   5
+    1  14  13  11
+    7   2  12   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : URDLDDRRULURDLLDRRUUULLDRRRDDLULLURURDDRULDLURDLLURURDLUL
+  Custo         : 57 movimentos
+  Nos expandidos: 7576280
+  Nos gerados   : 22716609
+  Mem pico (KB) : 493325
+  Tempo         : 2350996.249 ms
+  Fator b*      : 1.286
+======================================================================
+======================================================================
+Instancia #77  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _  13   2   4
+   12  14   6   9
+   15   1  10   3
+   11   5   8   7
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRRDDLDLLUUURRRDLDDLLURURDRDLLUULDRUULDRRULDRRDDLLUUUL
+  Custo         : 54 movimentos
+  Nos expandidos: 2184336
+  Nos gerados   : 6451311
+  Mem pico (KB) : 140521
+  Tempo         : 4706.797 ms
+  Fator b*      : 1.274
+======================================================================
+======================================================================
+Instancia #78  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3  14  13   6
+    4  15   8   9
+    5  12  10   _
+    2   7   1  11
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : LDLUUULDDDRULURDRUULDDRURULLDLDRRDLUURRDLLURRDDLUULLU
+  Custo         : 53 movimentos
+  Nos expandidos: 619251
+  Nos gerados   : 1827858
+  Mem pico (KB) : 40798
+  Tempo         : 1244.714 ms
+  Fator b*      : 1.247
+======================================================================
+======================================================================
+Instancia #79  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _   1   9   7
+   11  13   5   3
+   14  12   4   2
+    8   6  10  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRDDDLULDRUULDRURDLLURRRDLDLUUURDRULDDLUUL
+  Custo         : 42 movimentos
+  Nos expandidos: 66552
+  Nos gerados   : 202161
+  Mem pico (KB) : 4616
+  Tempo         : 110.552 ms
+  Fator b*      : 1.254
+======================================================================
+======================================================================
+Instancia #80  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   _  15   8
+   13  12   3   5
+   10   1   4   6
+   14   9   7   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DDLUURDRURDDLULLURRRDDDLULUURDRDDLULDLUURRRULDRDLDLLUURUL
+  Custo         : 57 movimentos
+  Nos expandidos: 3973445
+  Nos gerados   : 11756319
+  Mem pico (KB) : 258676
+  Tempo         : 8696.023 ms
+  Fator b*      : 1.271
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Puzzle Solver ÔÇö 15-Puzzle
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_19.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #91  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9   7   5   2
+   14  15  12  10
+   11   3   6   1
+    8  13   _   4
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : ULURRDLLLURRRDLLLDRRRULLDRULUURDLURRDLDLLUURDDDLUURDLURUL
+  Custo         : 57 movimentos
+  Nos expandidos: 18149642
+  Nos gerados   : 53573820
+  Mem pico (KB) : 1155284
+  Tempo         : 1183974.457 ms
+  Fator b*      : 1.307
+======================================================================
+======================================================================
+Instancia #92  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    3   2   7   9
+    _  15  12   4
+    6  11   5  14
+    8  13  10   1
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DRURDLLDRRURDLULUULDDRURRULLDRRDLLDLUURRRULDDLUULDRURDLLU
+  Custo         : 57 movimentos
+  Nos expandidos: 45112049
+  Nos gerados   : 134238885
+  Mem pico (KB) : 2832406
+  Tempo         : 156176.442 ms
+  Fator b*      : 1.329
+======================================================================
+======================================================================
+Instancia #93  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   13   9  14   6
+   12   8   1   2
+    3   4   _   7
+    5  10  11  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : UULDLDRURDDLUUULDDDRUUULDDRURULDRRULDRDLDLUULU
+  Custo         : 46 movimentos
+  Nos expandidos: 455559
+  Nos gerados   : 1375085
+  Mem pico (KB) : 30668
+  Tempo         : 1010.203 ms
+  Fator b*      : 1.285
+======================================================================
+======================================================================
+Instancia #94  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    5   7  11   8
+    _  14   9  13
+   10  12   3  15
+    6   1   4   2
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DDRRRUUULDDDLUUURDDRUULDLLDDRURDLURRULLLDRRULULDDRUUL
+  Custo         : 53 movimentos
+  Nos expandidos: 275556
+  Nos gerados   : 822545
+  Mem pico (KB) : 18599
+  Tempo         : 520.617 ms
+  Fator b*      : 1.227
+======================================================================
+======================================================================
+Instancia #95  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    4   3   6  13
+    7  15   9   _
+   10   5   8  11
+    2  12   1  14
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : ULDLDLDRUULDRRURDLUULDLDRRDLURUULDDRDRUUULDRULLDLU
+  Custo         : 50 movimentos
+  Nos expandidos: 766111
+  Nos gerados   : 2287912
+  Mem pico (KB) : 50842
+  Tempo         : 1561.444 ms
+  Fator b*      : 1.271
+======================================================================
+Puzzle Solver ÔÇö 15-Puzzle
+Arquivo: C:\Users\Projeto Pesquisa\Downloads\trab-002-grafos\puzzle_solver\results\15puzzle_parallel\chunks\chunk_20.txt  |  5 instancias  |  Algoritmo: astar  |  Heuristica: manhattan  |  Timeout: 0 ms
+======================================================================
+Instancia #96  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    1   7  15  14
+    2   6   4   9
+   12  11  13   3
+    _   8   5  10
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RRUUULDDDLURRULLDRDRUURDLUURDLULDLDRRURDDLURULULL
+  Custo         : 49 movimentos
+  Nos expandidos: 1262379
+  Nos gerados   : 3795201
+  Mem pico (KB) : 83784
+  Tempo         : 9020.949 ms
+  Fator b*      : 1.292
+======================================================================
+======================================================================
+Instancia #97  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    9  14   5   7
+    8  15   1   2
+   10   4  13   6
+   12   _  11   3
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : UUURRDDDLULDRULURDLLURRRDDLUUULLDRURRDLDLUUL
+  Custo         : 44 movimentos
+  Nos expandidos: 191399
+  Nos gerados   : 577053
+  Mem pico (KB) : 12982
+  Tempo         : 1621.810 ms
+  Fator b*      : 1.273
+======================================================================
+======================================================================
+Instancia #98  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    _  11   3  12
+    5   2   1   9
+    8  10  14  15
+    7   4  13   6
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : RDRRULLLDRURDLDDLURDRULDRRUULDRULULLDDRRDLUURDLLDRUUUL
+  Custo         : 54 movimentos
+  Nos expandidos: 9536795
+  Nos gerados   : 28723046
+  Mem pico (KB) : 621373
+  Tempo         : 1079679.966 ms
+  Fator b*      : 1.311
+======================================================================
+======================================================================
+Instancia #99  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+    7  15   4   _
+   10   9   2   5
+   12  11  13   6
+    1   3  14   8
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DLULDRURDDDLULDLUURDDRURULLULDRDRRULULDDLURRURDLDDRULLLUU
+  Custo         : 57 movimentos
+  Nos expandidos: 5352880
+  Nos gerados   : 15718731
+  Mem pico (KB) : 341791
+  Tempo         : 10676.318 ms
+  Fator b*      : 1.278
+======================================================================
+======================================================================
+Instancia #100  (15-Puzzle)
+----------------------------------------------------------------------
+Estado inicial:
+   11   4   _   8
+    6  10   5  13
+   12   7  14   3
+    1   2   9  15
+Estado objetivo:
+    _   1   2   3
+    4   5   6   7
+    8   9  10  11
+   12  13  14  15
+----------------------------------------------------------------------
+>>> A* com Manhattan Distance
+  Algoritmo     : A* + Manhattan
+  Solucao       : DRDLUURDLLULDRURDLDDRURULLULDRDDLURDRURULULDDRUULDDLUU
+  Custo         : 54 movimentos
+  Nos expandidos: 4605564
+  Nos gerados   : 13827254
+  Mem pico (KB) : 303092
+  Tempo         : 9806.879 ms
+  Fator b*      : 1.293
+======================================================================
